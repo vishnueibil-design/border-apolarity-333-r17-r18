@@ -1,0 +1,252 @@
+{
+  "summary": "Ideal #156 passes ALL tested Hilbert-function & colon/coupling bounds at r=17; positive control rules out naive L_ell invertibility on unsaturated Borel limits.",
+  "module1_phase1_colon": {
+    "total_borel_families": 227,
+    "discrete_survivors": 72,
+    "p1_eliminated_poly_gcd": 12,
+    "p1_survivors": 17,
+    "killed_by_colon_bound": 0,
+    "ideal_156_colon": {
+      "rkA": 387,
+      "slackA": 1,
+      "colonA": 34,
+      "minKA": 36,
+      "rkB": 387,
+      "slackB": 1,
+      "colonB": 34,
+      "minKB": 36
+    },
+    "time_sec": 9.604
+  },
+  "module2_weight_blocks_deg4": {
+    "weight_block_dims": {
+      "310": [
+        540,
+        12
+      ],
+      "220": [
+        684,
+        15
+      ],
+      "211": [
+        1008,
+        39
+      ]
+    },
+    "discrete_killed_310": 0,
+    "discrete_killed_130": 0,
+    "discrete_killed_220": 0,
+    "p1_killed_fixed_deg4": 0,
+    "ideal_156_deg4": {
+      "rk_310": 1457,
+      "lim_310": 1468,
+      "rk_130": 1457,
+      "rk_220": 1997,
+      "lim_220": 2008
+    },
+    "time_sec": 11.635
+  },
+  "module3_ideal156_deep_audit": {
+    "base_rk_211": 3614,
+    "lim_211": 3628,
+    "num_hwvs_210": 4,
+    "num_hwvs_201": 4,
+    "saturation_defects_210": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "all_16_pairs_survive_211": true,
+    "pairs": [
+      {
+        "hwv_210": 0,
+        "hwv_201": 0,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3617,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 0,
+        "hwv_201": 1,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3616,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 0,
+        "hwv_201": 2,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3616,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 0,
+        "hwv_201": 3,
+        "dim_MA": 32,
+        "rk_211_fullMA": 3615,
+        "rk_300_fullMA": 146,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 1,
+        "hwv_201": 0,
+        "dim_MA": 32,
+        "rk_211_fullMA": 3616,
+        "rk_300_fullMA": 146,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 1,
+        "hwv_201": 1,
+        "dim_MA": 32,
+        "rk_211_fullMA": 3615,
+        "rk_300_fullMA": 146,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 1,
+        "hwv_201": 2,
+        "dim_MA": 32,
+        "rk_211_fullMA": 3615,
+        "rk_300_fullMA": 146,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 1,
+        "hwv_201": 3,
+        "dim_MA": 34,
+        "rk_211_fullMA": 3614,
+        "rk_300_fullMA": 150,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 2,
+        "hwv_201": 0,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3617,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 2,
+        "hwv_201": 1,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3616,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 2,
+        "hwv_201": 2,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3616,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 2,
+        "hwv_201": 3,
+        "dim_MA": 32,
+        "rk_211_fullMA": 3615,
+        "rk_300_fullMA": 146,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 3,
+        "hwv_201": 0,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3618,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 3,
+        "hwv_201": 1,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3617,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 3,
+        "hwv_201": 2,
+        "dim_MA": 30,
+        "rk_211_fullMA": 3617,
+        "rk_300_fullMA": 141,
+        "passes_all_hilbert": true
+      },
+      {
+        "hwv_210": 3,
+        "hwv_201": 3,
+        "dim_MA": 32,
+        "rk_211_fullMA": 3616,
+        "rk_300_fullMA": 146,
+        "passes_all_hilbert": true
+      }
+    ],
+    "time_sec": 2.1
+  },
+  "module4_positive_controls": {
+    "positive_control_1_strassen_smooth": {
+      "invertible": true,
+      "max_rk_L_ell": 7,
+      "r": 7,
+      "commutes": true,
+      "non_commuting_pairs": 0,
+      "saturation_defect": 0,
+      "status": "COMMUTES_EXACTLY"
+    },
+    "positive_control_2_borel_222_r7": {
+      "invertible": false,
+      "max_rk_L_ell": 6,
+      "r": 7,
+      "commutes": false,
+      "saturation_defect": 1,
+      "status": "SINGULAR_L_ELL (6/7)"
+    },
+    "ideal_156_hwv_commutativity": [
+      {
+        "hwv": 0,
+        "invertible": false,
+        "max_rk_L_ell": 10,
+        "r": 17,
+        "commutes": false,
+        "saturation_defect": 7,
+        "status": "SINGULAR_L_ELL (10/17)"
+      },
+      {
+        "hwv": 1,
+        "invertible": false,
+        "max_rk_L_ell": 10,
+        "r": 17,
+        "commutes": false,
+        "saturation_defect": 7,
+        "status": "SINGULAR_L_ELL (10/17)"
+      },
+      {
+        "hwv": 2,
+        "invertible": false,
+        "max_rk_L_ell": 10,
+        "r": 17,
+        "commutes": false,
+        "saturation_defect": 7,
+        "status": "SINGULAR_L_ELL (10/17)"
+      },
+      {
+        "hwv": 3,
+        "invertible": false,
+        "max_rk_L_ell": 10,
+        "r": 17,
+        "commutes": false,
+        "saturation_defect": 7,
+        "status": "SINGULAR_L_ELL (10/17)"
+      }
+    ],
+    "time_sec": 0.168
+  },
+  "total_elapsed_sec": 23.527
+}

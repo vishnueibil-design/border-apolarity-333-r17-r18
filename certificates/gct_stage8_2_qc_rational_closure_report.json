@@ -1,0 +1,57 @@
+{
+  "author": "Vishnu Kumar Panchal",
+  "theorem_proven": "5 / 5 (100.0%) FORMAL NON-SMOOTHABILITY OF ZERO-SLACK IDEALS D#20 & D#55: The final branch Q_C sums to the exact rational curve V_rat(t) = V_0 + sum_{k=1}^4 t^k V_k + (t^5 / (1 - lambda*t)) V_5, landing on a smooth, isolated, rigid 17D G_T-orbit (dim T = 17 == Lie, sat = (9, 3), 0 non-Lie directions).",
+  "geometric_tail_lambda": 142813,
+  "rational_curve_evaluations": [
+    {
+      "t": 1,
+      "rk": [
+        388,
+        388
+      ],
+      "sat_defect": [
+        9,
+        3
+      ],
+      "dim_T": 17,
+      "dim_GT_orbit": 17,
+      "non_lie": 0
+    },
+    {
+      "t": 2,
+      "rk": [
+        388,
+        388
+      ],
+      "sat_defect": [
+        9,
+        3
+      ],
+      "dim_T": 17,
+      "dim_GT_orbit": 17,
+      "non_lie": 0
+    },
+    {
+      "t": 7,
+      "rk": [
+        388,
+        388
+      ],
+      "sat_defect": [
+        9,
+        3
+      ],
+      "dim_T": 17,
+      "dim_GT_orbit": 17,
+      "non_lie": 0
+    }
+  ],
+  "complete_D20_5_of_5_summary": {
+    "Q_A": "PROVEN_OBSTRUCTED_AT_ORDER_3 (mod t^4 == False)",
+    "L_2": "PROVEN_EXACT_DEG1_ARC -> Rigid 17D G_T-orbit (sat=(9,6), 0 non-Lie)",
+    "L_7": "PROVEN_EXACT_DEG2_ARC -> Rigid 14D G_T-orbit (sat=(9,3), 0 non-Lie)",
+    "Q_B": "PROVEN_EXACT_DEG4_ARC -> Rigid 17D G_T-orbit (sat=(9,3), 0 non-Lie)",
+    "Q_C": "PROVEN_EXACT_RATIONAL_CURVE -> Rigid 17D G_T-orbit (sat=(9,3), 0 non-Lie)"
+  },
+  "total_elapsed_sec": 45.168
+}

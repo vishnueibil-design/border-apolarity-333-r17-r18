@@ -1,0 +1,533 @@
+{
+  "module1_grenet": {
+    "n=2": {
+      "matrix_size": 3,
+      "verified": "EXACT_SYMBOLIC",
+      "time_sec": 0.0399
+    },
+    "n=3": {
+      "matrix_size": 7,
+      "verified": "EXACT_SYMBOLIC",
+      "time_sec": 0.3329
+    },
+    "n=4": {
+      "matrix_size": 15,
+      "verified": "EXACT_INTEGER_25_TRIALS",
+      "time_sec": 4.8594
+    }
+  },
+  "module2_lie_stabilizers": {
+    "n=2": {
+      "gl_dim": 16,
+      "det_stab": 6,
+      "det_orbit": 10,
+      "perm_stab": 6,
+      "perm_orbit": 10,
+      "symmetry_drop": 0
+    },
+    "n=3": {
+      "gl_dim": 81,
+      "det_stab": 16,
+      "det_orbit": 65,
+      "perm_stab": 4,
+      "perm_orbit": 77,
+      "symmetry_drop": 12
+    }
+  },
+  "module3_determinantal_hunter": {
+    "perm2_det1_ood_mse": 1.119248,
+    "perm2_det2_ood_mse": 1.8637683800860925e-15,
+    "perm2_discovered_2x2": "[[-x_01, -x_11], [x_00, -x_10]]",
+    "sympy_exact_verified": true
+  },
+  "module4_gct_rep_theory": {
+    "saxl": {
+      "k=2": {
+        "rho": [
+          2,
+          1
+        ],
+        "d": 3,
+        "num_partitions": 3,
+        "zeros": 0,
+        "min_g": 1,
+        "max_g": 1,
+        "max_lam": [
+          3
+        ],
+        "time_sec": 0.0002
+      },
+      "k=3": {
+        "rho": [
+          3,
+          2,
+          1
+        ],
+        "d": 6,
+        "num_partitions": 11,
+        "zeros": 0,
+        "min_g": 1,
+        "max_g": 5,
+        "max_lam": [
+          3,
+          2,
+          1
+        ],
+        "time_sec": 0.001
+      },
+      "k=4": {
+        "rho": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "d": 10,
+        "num_partitions": 42,
+        "zeros": 0,
+        "min_g": 1,
+        "max_g": 117,
+        "max_lam": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "time_sec": 0.0133
+      }
+    },
+    "det_rectangular_kronecker": {
+      "det_2_deg_3": {
+        "m": 2,
+        "d": 3,
+        "N": 6,
+        "rect": [
+          3,
+          3
+        ],
+        "nonzero_count": 4,
+        "zero_count": 7,
+        "sample_zero_obstruction_candidates": [
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "top_multiplicities": [
+          [
+            [
+              6
+            ],
+            1
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            1
+          ],
+          [
+            [
+              3,
+              1,
+              1,
+              1
+            ],
+            1
+          ]
+        ],
+        "time_sec": 0.0022
+      },
+      "det_2_deg_4": {
+        "m": 2,
+        "d": 4,
+        "N": 8,
+        "rect": [
+          4,
+          4
+        ],
+        "nonzero_count": 7,
+        "zero_count": 15,
+        "sample_zero_obstruction_candidates": [
+          [
+            7,
+            1
+          ],
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            4,
+            2,
+            1,
+            1
+          ]
+        ],
+        "top_multiplicities": [
+          [
+            [
+              8
+            ],
+            1
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            1
+          ],
+          [
+            [
+              5,
+              1,
+              1,
+              1
+            ],
+            1
+          ]
+        ],
+        "time_sec": 0.0073
+      },
+      "det_3_deg_2": {
+        "m": 3,
+        "d": 2,
+        "N": 6,
+        "rect": [
+          2,
+          2,
+          2
+        ],
+        "nonzero_count": 4,
+        "zero_count": 7,
+        "sample_zero_obstruction_candidates": [
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "top_multiplicities": [
+          [
+            [
+              6
+            ],
+            1
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            1
+          ],
+          [
+            [
+              3,
+              1,
+              1,
+              1
+            ],
+            1
+          ]
+        ],
+        "time_sec": 0.0007
+      },
+      "det_3_deg_3": {
+        "m": 3,
+        "d": 3,
+        "N": 9,
+        "rect": [
+          3,
+          3,
+          3
+        ],
+        "nonzero_count": 17,
+        "zero_count": 13,
+        "sample_zero_obstruction_candidates": [
+          [
+            8,
+            1
+          ],
+          [
+            7,
+            1,
+            1
+          ],
+          [
+            6,
+            2,
+            1
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            3,
+            1
+          ],
+          [
+            5,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "top_multiplicities": [
+          [
+            [
+              5,
+              2,
+              2
+            ],
+            2
+          ],
+          [
+            [
+              3,
+              3,
+              1,
+              1,
+              1
+            ],
+            2
+          ],
+          [
+            [
+              9
+            ],
+            1
+          ]
+        ],
+        "time_sec": 0.0181
+      },
+      "det_3_deg_4": {
+        "m": 3,
+        "d": 4,
+        "N": 12,
+        "rect": [
+          4,
+          4,
+          4
+        ],
+        "nonzero_count": 52,
+        "zero_count": 25,
+        "sample_zero_obstruction_candidates": [
+          [
+            11,
+            1
+          ],
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            8,
+            3,
+            1
+          ],
+          [
+            8,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "top_multiplicities": [
+          [
+            [
+              5,
+              3,
+              2,
+              1,
+              1
+            ],
+            4
+          ],
+          [
+            [
+              6,
+              3,
+              1,
+              1,
+              1
+            ],
+            3
+          ],
+          [
+            [
+              6,
+              2,
+              2,
+              2
+            ],
+            3
+          ]
+        ],
+        "time_sec": 0.1485
+      },
+      "det_4_deg_3": {
+        "m": 4,
+        "d": 3,
+        "N": 12,
+        "rect": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "nonzero_count": 52,
+        "zero_count": 25,
+        "sample_zero_obstruction_candidates": [
+          [
+            11,
+            1
+          ],
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            9,
+            2,
+            1
+          ],
+          [
+            8,
+            3,
+            1
+          ],
+          [
+            8,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "top_multiplicities": [
+          [
+            [
+              5,
+              3,
+              2,
+              1,
+              1
+            ],
+            4
+          ],
+          [
+            [
+              6,
+              3,
+              1,
+              1,
+              1
+            ],
+            3
+          ],
+          [
+            [
+              6,
+              2,
+              2,
+              2
+            ],
+            3
+          ]
+        ],
+        "time_sec": 0.0335
+      }
+    }
+  },
+  "total_elapsed_sec": 6.006
+}

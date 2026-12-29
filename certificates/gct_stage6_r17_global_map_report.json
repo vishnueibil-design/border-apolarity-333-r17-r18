@@ -1,0 +1,276 @@
+{
+  "global_findings": [
+    "All 6 isolated-point P^1 families (10 discrete points) at r=17 have ZERO surviving (1,1,1) triples (100% globally eliminated).",
+    "All 72^3 = 373,248 pure discrete triples collapse to EXACTLY 361 surviving (1,1,1) Z_3 orbits across 53 active ideals (19/72 globally eliminated).",
+    "0 / 361 surviving pure discrete orbits are eliminated by (2,1,1)+(1,2,1)+(1,1,2) <= 3628 \u2014 proving a global Hilbert-function barrier at r=17.",
+    "Only 11 true full P^1 curves survive Phase 1 (63 generic [1:17] surviving (1,1,1) orbits)."
+  ],
+  "module1_phase1_p1_loci": {
+    "discrete_phase1_survivors": 72,
+    "p1_total": 29,
+    "p1_eliminated_empty": 12,
+    "p1_collapsed_to_isolated_families": 6,
+    "p1_isolated_points_total": 10,
+    "p1_isolated_map": {
+      "96": [
+        "h1"
+      ],
+      "122": [
+        "h2"
+      ],
+      "188": [
+        "h1",
+        "h2"
+      ],
+      "194": [
+        "h1",
+        "h2"
+      ],
+      "213": [
+        "h1",
+        "h2"
+      ],
+      "217": [
+        "h1",
+        "h2"
+      ]
+    },
+    "p1_full_curve_ids": [
+      193,
+      197,
+      199,
+      200,
+      204,
+      205,
+      206,
+      207,
+      212,
+      214,
+      215
+    ],
+    "time_sec": 10.935
+  },
+  "module2_global_111_scan": {
+    "total_triples_scanned": 804357,
+    "unique_111_dual_subspaces": 922,
+    "memoized_intersections": 1573,
+    "pure_discrete_surviving_orbits": 361,
+    "active_discrete_ideal_count": 53,
+    "eliminated_discrete_ideal_count": 19,
+    "active_discrete_ideal_ids": [
+      12,
+      20,
+      32,
+      37,
+      39,
+      40,
+      41,
+      42,
+      54,
+      55,
+      65,
+      66,
+      67,
+      71,
+      78,
+      79,
+      85,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      107,
+      108,
+      109,
+      111,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      133,
+      134,
+      135,
+      137,
+      151,
+      154,
+      156,
+      157,
+      167,
+      174,
+      177,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226
+    ],
+    "isolated_p1_pt_surviving_orbits": 0,
+    "full_p1_Ifixed_surviving_orbits": 1641,
+    "full_p1_generic_1_17_surviving_orbits": 63,
+    "top_12_min_rk111_discrete_orbits": [
+      [
+        20,
+        55,
+        85,
+        710
+      ],
+      [
+        20,
+        156,
+        129,
+        710
+      ],
+      [
+        20,
+        156,
+        130,
+        710
+      ],
+      [
+        41,
+        156,
+        129,
+        710
+      ],
+      [
+        41,
+        156,
+        130,
+        710
+      ],
+      [
+        55,
+        107,
+        156,
+        710
+      ],
+      [
+        55,
+        109,
+        156,
+        710
+      ],
+      [
+        67,
+        107,
+        156,
+        710
+      ],
+      [
+        67,
+        109,
+        156,
+        710
+      ],
+      [
+        156,
+        156,
+        156,
+        710
+      ],
+      [
+        156,
+        156,
+        223,
+        710
+      ],
+      [
+        156,
+        156,
+        225,
+        710
+      ]
+    ],
+    "time_sec": 23.299
+  },
+  "module3_global_211_filter": {
+    "orbits_tested": 361,
+    "killed_by_211": 0,
+    "min_rk_211": 3605,
+    "max_rk_211": 3621,
+    "lim_211": 3628,
+    "unique_211_dual_subspaces": 2323,
+    "time_sec": 19.256
+  },
+  "module4_slack_audit": {
+    "active_count": 53,
+    "zero_slack_ideals": [
+      {
+        "id": 20,
+        "rk": [
+          388,
+          388
+        ],
+        "slack": [
+          0,
+          0
+        ],
+        "sat_defect": [
+          9,
+          6
+        ]
+      },
+      {
+        "id": 55,
+        "rk": [
+          388,
+          388
+        ],
+        "slack": [
+          0,
+          0
+        ],
+        "sat_defect": [
+          6,
+          9
+        ]
+      }
+    ],
+    "slack_distribution": {
+      "(0,0)": 2,
+      "(0,1)": 3,
+      "(0,2)": 3,
+      "(0,4)": 1,
+      "(0,8)": 2,
+      "(1,0)": 3,
+      "(1,1)": 1,
+      "(1,10)": 1,
+      "(1,2)": 1,
+      "(1,3)": 2,
+      "(1,5)": 1,
+      "(1,7)": 3,
+      "(1,8)": 1,
+      "(10,1)": 1,
+      "(2,0)": 3,
+      "(2,1)": 1,
+      "(2,2)": 1,
+      "(2,4)": 1,
+      "(2,5)": 1,
+      "(2,7)": 2,
+      "(3,1)": 2,
+      "(3,4)": 1,
+      "(3,6)": 1,
+      "(4,0)": 1,
+      "(4,2)": 1,
+      "(4,3)": 1,
+      "(5,1)": 1,
+      "(5,2)": 1,
+      "(6,3)": 1,
+      "(7,1)": 3,
+      "(7,2)": 2,
+      "(7,7)": 1,
+      "(8,0)": 2,
+      "(8,1)": 1
+    },
+    "time_sec": 0.109
+  },
+  "total_elapsed_sec": 53.69
+}

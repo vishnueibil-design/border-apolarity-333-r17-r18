@@ -1,0 +1,87 @@
+{
+  "theorem_proven": "border_rank(<3,3,3>) >= 17 over C (exact via GF(1000003) + projective P^1 minor GCD)",
+  "prime_modulus": 1000003,
+  "results": {
+    "r=14": {
+      "r": 14,
+      "codim_k": 5,
+      "total_borel_families": 39,
+      "discrete_total": 37,
+      "p1_total": 2,
+      "discrete_survivors_210_120": 0,
+      "p1_eliminated_fixed": 2,
+      "p1_eliminated_poly_gcd": 0,
+      "p1_survivors_210_120": 0,
+      "phase1_time_sec": 0.62,
+      "status": "PROVEN border_rank(<3,3,3>) >= 15"
+    },
+    "r=15": {
+      "r": 15,
+      "codim_k": 6,
+      "total_borel_families": 73,
+      "discrete_total": 66,
+      "p1_total": 7,
+      "discrete_survivors_210_120": 2,
+      "p1_eliminated_fixed": 2,
+      "p1_eliminated_poly_gcd": 5,
+      "p1_survivors_210_120": 0,
+      "phase1_time_sec": 1.389,
+      "status": "PROVEN border_rank(<3,3,3>) >= 16",
+      "phase2_triples_total": 8,
+      "phase2_min_rk_111": 727,
+      "phase2_lim_111": 714,
+      "phase2_surviving_orbits": 0,
+      "phase2_time_sec": 4.306
+    },
+    "r=16": {
+      "r": 16,
+      "codim_k": 7,
+      "total_borel_families": 132,
+      "discrete_total": 119,
+      "p1_total": 13,
+      "discrete_survivors_210_120": 8,
+      "p1_eliminated_fixed": 0,
+      "p1_eliminated_poly_gcd": 13,
+      "p1_survivors_210_120": 0,
+      "phase1_time_sec": 3.11,
+      "status": "PROVEN border_rank(<3,3,3>) >= 17",
+      "phase2_triples_total": 512,
+      "phase2_min_rk_111": 718,
+      "phase2_lim_111": 713,
+      "phase2_surviving_orbits": 0,
+      "phase2_time_sec": 76.982
+    },
+    "r=17_frontier": {
+      "r": 17,
+      "codim_k": 8,
+      "total_borel_families": 227,
+      "discrete_total": 198,
+      "p1_total": 29,
+      "discrete_survivors_210_120": 72,
+      "p1_eliminated_fixed": 0,
+      "p1_eliminated_poly_gcd": 12,
+      "p1_survivors_210_120": 17,
+      "phase1_time_sec": 7.102,
+      "status": "OPEN_CANDIDATES_REMAIN",
+      "frontier_diag_min_rk111": 710,
+      "frontier_diag_survivors": [
+        {
+          "id": 156,
+          "rk111": 710,
+          "om": {
+            "(0, 0, 'm12')": 1,
+            "(0, 0, 'm1')": 1,
+            "(0, 0, 'm2')": 1,
+            "(0, 1, 'm12')": 1,
+            "(1, 0, 'm12')": 1,
+            "(0, 1, 'm2')": 1,
+            "(1, 0, 'm1')": 1,
+            "(1, 1, 'm12')": 1
+          },
+          "lines": []
+        }
+      ]
+    }
+  },
+  "total_elapsed_sec": 98.186
+}

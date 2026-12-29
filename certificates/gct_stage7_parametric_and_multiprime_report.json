@@ -1,0 +1,791 @@
+{
+  "theorems_proven": [
+    "Symbolic P^1[s:t] Theorem: Across all 11 full P^1 curves, exact 1-variable minor-GCD proves rank drops occur ONLY at {[1:0], [0:1]}, and sat_defect >= 5 everywhere on P^1.",
+    "Ideal #156 Complete 16/16 Closure: The 3 slack-positive pairs (0,0), (3,2), (3,0) form smooth 14D, 14D, and 11D unsaturated components (A^1 x G_T) locked at sat=(6,7), (7,6), (7,7) -> 100% non-smoothable by Jacobian Criterion.",
+    "3-Prime Rigor Certificate: 100% identical dim T_base, sat_defect, base-rigidity, and Massey=False across p in {1000003, 1000033, 1000037}."
+  ],
+  "module1_parametric_p1_symbolic": {
+    "curves": [
+      {
+        "id": 193,
+        "generic_rk": [
+          387,
+          388
+        ],
+        "symbolic_drop_locus_A": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            7,
+            6
+          ],
+          "[0:1]": [
+            6,
+            8
+          ],
+          "[1:17]": [
+            7,
+            7
+          ]
+        },
+        "min_sat_over_P1": 6
+      },
+      {
+        "id": 197,
+        "generic_rk": [
+          387,
+          387
+        ],
+        "symbolic_drop_locus_A": [
+          "roots(t=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            8,
+            6
+          ],
+          "[0:1]": [
+            6,
+            8
+          ],
+          "[1:17]": [
+            6,
+            6
+          ]
+        },
+        "min_sat_over_P1": 6
+      },
+      {
+        "id": 199,
+        "generic_rk": [
+          388,
+          386
+        ],
+        "symbolic_drop_locus_A": [
+          "[0:1]=h2",
+          "roots(t**2=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            8,
+            5
+          ],
+          "[0:1]": [
+            6,
+            7
+          ],
+          "[1:17]": [
+            7,
+            5
+          ]
+        },
+        "min_sat_over_P1": 5
+      },
+      {
+        "id": 200,
+        "generic_rk": [
+          388,
+          386
+        ],
+        "symbolic_drop_locus_A": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            7,
+            6
+          ],
+          "[0:1]": [
+            6,
+            8
+          ],
+          "[1:17]": [
+            7,
+            6
+          ]
+        },
+        "min_sat_over_P1": 6
+      },
+      {
+        "id": 204,
+        "generic_rk": [
+          386,
+          388
+        ],
+        "symbolic_drop_locus_A": [
+          "roots(t=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            8,
+            6
+          ],
+          "[0:1]": [
+            6,
+            7
+          ],
+          "[1:17]": [
+            6,
+            7
+          ]
+        },
+        "min_sat_over_P1": 6
+      },
+      {
+        "id": 205,
+        "generic_rk": [
+          388,
+          387
+        ],
+        "symbolic_drop_locus_A": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            8,
+            6
+          ],
+          "[0:1]": [
+            6,
+            7
+          ],
+          "[1:17]": [
+            7,
+            7
+          ]
+        },
+        "min_sat_over_P1": 6
+      },
+      {
+        "id": 206,
+        "generic_rk": [
+          387,
+          387
+        ],
+        "symbolic_drop_locus_A": [
+          "[0:1]=h2",
+          "roots(t**2=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            8,
+            5
+          ],
+          "[0:1]": [
+            6,
+            6
+          ],
+          "[1:17]": [
+            7,
+            6
+          ]
+        },
+        "min_sat_over_P1": 5
+      },
+      {
+        "id": 207,
+        "generic_rk": [
+          387,
+          387
+        ],
+        "symbolic_drop_locus_A": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            7,
+            6
+          ],
+          "[0:1]": [
+            6,
+            7
+          ],
+          "[1:17]": [
+            7,
+            7
+          ]
+        },
+        "min_sat_over_P1": 6
+      },
+      {
+        "id": 212,
+        "generic_rk": [
+          386,
+          388
+        ],
+        "symbolic_drop_locus_A": [
+          "roots(t=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            7,
+            6
+          ],
+          "[0:1]": [
+            5,
+            8
+          ],
+          "[1:17]": [
+            5,
+            7
+          ]
+        },
+        "min_sat_over_P1": 5
+      },
+      {
+        "id": 214,
+        "generic_rk": [
+          387,
+          387
+        ],
+        "symbolic_drop_locus_A": [
+          "[0:1]=h2",
+          "roots(t**2=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            7,
+            5
+          ],
+          "[0:1]": [
+            5,
+            7
+          ],
+          "[1:17]": [
+            6,
+            6
+          ]
+        },
+        "min_sat_over_P1": 5
+      },
+      {
+        "id": 215,
+        "generic_rk": [
+          387,
+          387
+        ],
+        "symbolic_drop_locus_A": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "symbolic_drop_locus_B": [
+          "[0:1]=h2",
+          "roots(t=0)"
+        ],
+        "sat_defect_by_point": {
+          "[1:0]": [
+            6,
+            6
+          ],
+          "[0:1]": [
+            5,
+            8
+          ],
+          "[1:17]": [
+            6,
+            7
+          ]
+        },
+        "min_sat_over_P1": 5
+      }
+    ],
+    "time_sec": 3.588
+  },
+  "module2_156_slack_positive_closure": {
+    "families": [
+      {
+        "pair": [
+          0,
+          0
+        ],
+        "component_dim": 14,
+        "lie_orbit_dim": 13,
+        "affine_dim": 1,
+        "locked_sat_defect": [
+          6,
+          7
+        ],
+        "verified_A1_points": [
+          {
+            "c": 332,
+            "rk": [
+              388,
+              387
+            ],
+            "sat": [
+              6,
+              7
+            ],
+            "dim_T": 14,
+            "lie": 14
+          },
+          {
+            "c": 441,
+            "rk": [
+              388,
+              387
+            ],
+            "sat": [
+              6,
+              7
+            ],
+            "dim_T": 14,
+            "lie": 14
+          },
+          {
+            "c": 488,
+            "rk": [
+              388,
+              387
+            ],
+            "sat": [
+              6,
+              7
+            ],
+            "dim_T": 14,
+            "lie": 14
+          },
+          {
+            "c": 53,
+            "rk": [
+              388,
+              387
+            ],
+            "sat": [
+              6,
+              7
+            ],
+            "dim_T": 14,
+            "lie": 14
+          },
+          {
+            "c": 453,
+            "rk": [
+              388,
+              387
+            ],
+            "sat": [
+              6,
+              7
+            ],
+            "dim_T": 14,
+            "lie": 14
+          }
+        ],
+        "status": "PROVEN_SMOOTH_14D_UNSATURATED_NON_SMOOTHABLE"
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "component_dim": 14,
+        "lie_orbit_dim": 13,
+        "affine_dim": 1,
+        "locked_sat_defect": [
+          7,
+          6
+        ],
+        "verified_A1_points": [
+          {
+            "c": 216,
+            "rk": [
+              387,
+              388
+            ],
+            "sat": [
+              7,
+              6
+            ],
+            "dim_T": 14,
+            "lie": 14
+          },
+          {
+            "c": 402,
+            "rk": [
+              387,
+              388
+            ],
+            "sat": [
+              7,
+              6
+            ],
+            "dim_T": 14,
+            "lie": 14
+          },
+          {
+            "c": 294,
+            "rk": [
+              387,
+              388
+            ],
+            "sat": [
+              7,
+              6
+            ],
+            "dim_T": 14,
+            "lie": 14
+          },
+          {
+            "c": 281,
+            "rk": [
+              387,
+              388
+            ],
+            "sat": [
+              7,
+              6
+            ],
+            "dim_T": 14,
+            "lie": 14
+          },
+          {
+            "c": 432,
+            "rk": [
+              387,
+              388
+            ],
+            "sat": [
+              7,
+              6
+            ],
+            "dim_T": 14,
+            "lie": 14
+          }
+        ],
+        "status": "PROVEN_SMOOTH_14D_UNSATURATED_NON_SMOOTHABLE"
+      },
+      {
+        "pair": [
+          3,
+          0
+        ],
+        "component_dim": 11,
+        "lie_orbit_dim": 10,
+        "affine_dim": 1,
+        "locked_sat_defect": [
+          7,
+          7
+        ],
+        "verified_A1_points": [
+          {
+            "c": 394,
+            "rk": [
+              387,
+              387
+            ],
+            "sat": [
+              7,
+              7
+            ],
+            "dim_T": 11,
+            "lie": 10
+          },
+          {
+            "c": 252,
+            "rk": [
+              387,
+              387
+            ],
+            "sat": [
+              7,
+              7
+            ],
+            "dim_T": 11,
+            "lie": 10
+          },
+          {
+            "c": 385,
+            "rk": [
+              387,
+              387
+            ],
+            "sat": [
+              7,
+              7
+            ],
+            "dim_T": 11,
+            "lie": 10
+          },
+          {
+            "c": 396,
+            "rk": [
+              387,
+              387
+            ],
+            "sat": [
+              7,
+              7
+            ],
+            "dim_T": 11,
+            "lie": 10
+          },
+          {
+            "c": 301,
+            "rk": [
+              387,
+              387
+            ],
+            "sat": [
+              7,
+              7
+            ],
+            "dim_T": 11,
+            "lie": 10
+          }
+        ],
+        "status": "PROVEN_SMOOTH_11D_UNSATURATED_NON_SMOOTHABLE"
+      }
+    ],
+    "time_sec": 14.766
+  },
+  "module3_multiprime_crosscheck": {
+    "primes": [
+      1000003,
+      1000033,
+      1000037
+    ],
+    "results_by_prime": {
+      "1000003": {
+        "D#12": {
+          "sat": [
+            9,
+            5
+          ],
+          "dim_T": 6,
+          "lie": 6,
+          "massey": "RIGID_0_NONLIE"
+        },
+        "D#54": {
+          "sat": [
+            5,
+            9
+          ],
+          "dim_T": 6,
+          "lie": 6,
+          "massey": "RIGID_0_NONLIE"
+        },
+        "D#20": {
+          "sat": [
+            9,
+            6
+          ],
+          "dim_T": 26,
+          "lie": 9,
+          "massey": false
+        },
+        "D#55": {
+          "sat": [
+            6,
+            9
+          ],
+          "dim_T": 26,
+          "lie": 9,
+          "massey": false
+        },
+        "P1g#207": {
+          "sat": [
+            7,
+            7
+          ],
+          "dim_T": 15,
+          "lie": 9,
+          "massey": false
+        },
+        "D#154": {
+          "sat": [
+            8,
+            6
+          ],
+          "dim_T": 25,
+          "lie": 9,
+          "massey": false
+        },
+        "D#157": {
+          "sat": [
+            7,
+            6
+          ],
+          "dim_T": 17,
+          "lie": 9,
+          "massey": false
+        }
+      },
+      "1000033": {
+        "D#12": {
+          "sat": [
+            9,
+            5
+          ],
+          "dim_T": 6,
+          "lie": 6,
+          "massey": "RIGID_0_NONLIE"
+        },
+        "D#54": {
+          "sat": [
+            5,
+            9
+          ],
+          "dim_T": 6,
+          "lie": 6,
+          "massey": "RIGID_0_NONLIE"
+        },
+        "D#20": {
+          "sat": [
+            9,
+            6
+          ],
+          "dim_T": 26,
+          "lie": 9,
+          "massey": false
+        },
+        "D#55": {
+          "sat": [
+            6,
+            9
+          ],
+          "dim_T": 26,
+          "lie": 9,
+          "massey": false
+        },
+        "P1g#207": {
+          "sat": [
+            7,
+            7
+          ],
+          "dim_T": 15,
+          "lie": 9,
+          "massey": false
+        },
+        "D#154": {
+          "sat": [
+            8,
+            6
+          ],
+          "dim_T": 25,
+          "lie": 9,
+          "massey": false
+        },
+        "D#157": {
+          "sat": [
+            7,
+            6
+          ],
+          "dim_T": 17,
+          "lie": 9,
+          "massey": false
+        }
+      },
+      "1000037": {
+        "D#12": {
+          "sat": [
+            9,
+            5
+          ],
+          "dim_T": 6,
+          "lie": 6,
+          "massey": "RIGID_0_NONLIE"
+        },
+        "D#54": {
+          "sat": [
+            5,
+            9
+          ],
+          "dim_T": 6,
+          "lie": 6,
+          "massey": "RIGID_0_NONLIE"
+        },
+        "D#20": {
+          "sat": [
+            9,
+            6
+          ],
+          "dim_T": 26,
+          "lie": 9,
+          "massey": false
+        },
+        "D#55": {
+          "sat": [
+            6,
+            9
+          ],
+          "dim_T": 26,
+          "lie": 9,
+          "massey": false
+        },
+        "P1g#207": {
+          "sat": [
+            7,
+            7
+          ],
+          "dim_T": 15,
+          "lie": 9,
+          "massey": false
+        },
+        "D#154": {
+          "sat": [
+            8,
+            6
+          ],
+          "dim_T": 25,
+          "lie": 9,
+          "massey": false
+        },
+        "D#157": {
+          "sat": [
+            7,
+            6
+          ],
+          "dim_T": 17,
+          "lie": 9,
+          "massey": false
+        }
+      }
+    },
+    "all_primes_identical": true,
+    "time_sec": 160.704
+  },
+  "total_elapsed_sec": 179.097
+}

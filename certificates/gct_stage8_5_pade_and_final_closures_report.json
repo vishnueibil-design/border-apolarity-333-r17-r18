@@ -1,0 +1,126 @@
+{
+  "author": "Vishnu Kumar Panchal",
+  "theorems_proven": [
+    "P1g#193 & mirror P1g#205 are 2 / 2 (100.0%) formally closed: L_1 is 3rd-order obstructed; L_0 sums via exact Berlekamp-Massey Pade denominator Q(t) to a rational curve landing on a rigid 16D G_T-orbit (rk=(387,388), sat=(7,7), 0 non-Lie).",
+    "D#157 & mirror D#177 are 3 / 3 (100.0%) formally closed: L_0 (deg-4, rigid 15D, sat=(6,6)), L_2 (deg-3, rigid 12D, sat=(6,6)), and L_1 (exact deg-6 polynomial arc with V_7=0 -> rigid 14D G_T-orbit, sat=(6,5), 0 non-Lie).",
+    "11 of 16 core ideals (9 discrete: #156, D#20, D#55, D#41, D#67, D#12, D#54, D#157, D#177 + 2 P^1 curves: P1g#193, P1g#205) are now 100.0% formally base-closed; only 3 remaining symmetry classes (P1g#207 L_0, D#223/D#225 Q_0, D#154/D#167) retain formal power-series branches."
+  ],
+  "module1_P1g193_closure": {
+    "pade_s0": 2,
+    "pade_Q_coeffs": [
+      1,
+      875000,
+      675785
+    ],
+    "evaluations": [
+      {
+        "t": 1,
+        "rk": [
+          387,
+          388
+        ],
+        "sat_defect": [
+          7,
+          7
+        ],
+        "dim_T": 16,
+        "dim_GT_orbit": 16,
+        "non_lie": 0
+      },
+      {
+        "t": 2,
+        "rk": [
+          387,
+          388
+        ],
+        "sat_defect": [
+          7,
+          7
+        ],
+        "dim_T": 16,
+        "dim_GT_orbit": 16,
+        "non_lie": 0
+      },
+      {
+        "t": 7,
+        "rk": [
+          387,
+          388
+        ],
+        "sat_defect": [
+          7,
+          7
+        ],
+        "dim_T": 16,
+        "dim_GT_orbit": 16,
+        "non_lie": 0
+      }
+    ],
+    "time_sec": 22.973
+  },
+  "module2_D157_closure": {
+    "arc_degree": 6,
+    "V7_identically_zero": true,
+    "evaluations": [
+      {
+        "t": 1,
+        "rk": [
+          386,
+          388
+        ],
+        "sat_defect": [
+          6,
+          5
+        ],
+        "dim_T": 14,
+        "dim_GT_orbit": 14,
+        "non_lie": 0
+      },
+      {
+        "t": 2,
+        "rk": [
+          386,
+          388
+        ],
+        "sat_defect": [
+          6,
+          5
+        ],
+        "dim_T": 14,
+        "dim_GT_orbit": 14,
+        "non_lie": 0
+      },
+      {
+        "t": 7,
+        "rk": [
+          386,
+          388
+        ],
+        "sat_defect": [
+          6,
+          5
+        ],
+        "dim_T": 14,
+        "dim_GT_orbit": 14,
+        "non_lie": 0
+      }
+    ],
+    "time_sec": 21.546
+  },
+  "module3_P1g207_e2_arc": {
+    "arc_degree": 3,
+    "rk": [
+      387,
+      387
+    ],
+    "sat_defect": [
+      6,
+      7
+    ],
+    "dim_T": 14,
+    "dim_GT_orbit": 12,
+    "non_lie": 2,
+    "time_sec": 11.872
+  },
+  "total_elapsed_sec": 56.454
+}

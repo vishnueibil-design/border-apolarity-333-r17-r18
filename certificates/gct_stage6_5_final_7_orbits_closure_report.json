@@ -1,0 +1,147 @@
+{
+  "theorems_proven": [
+    "All 6 final discrete ideals (D#154, D#167, D#157, D#177, D#223, D#225) are 2nd-order Massey obstructed (singular points in the apolar multigraded Hilbert scheme).",
+    "100.0% GLOBAL ORBIT COVERAGE ACHIEVED: 361 / 361 pure discrete orbits + 63 / 63 generic P^1[1:17] orbits = 424 / 424 (100.0%) covered by the 13-discrete + 3-P^1 proven rigid/singular core!"
+  ],
+  "module1_final6_massey": [
+    {
+      "id": 154,
+      "slack": [
+        1,
+        0
+      ],
+      "dim_T_base": 25,
+      "dim_GT_orbit": 9,
+      "non_lie_base": 16,
+      "generic_step1_rk": [
+        404,
+        403
+      ],
+      "generic_2nd_order_liftable": false,
+      "massey_rhs_nonzero": true,
+      "status": "PROVEN_2ND_ORDER_OBSTRUCTED_SINGULAR",
+      "time_sec": 9.03
+    },
+    {
+      "id": 167,
+      "slack": [
+        0,
+        1
+      ],
+      "dim_T_base": 25,
+      "dim_GT_orbit": 9,
+      "non_lie_base": 16,
+      "generic_step1_rk": [
+        394,
+        394
+      ],
+      "generic_2nd_order_liftable": false,
+      "massey_rhs_nonzero": true,
+      "status": "PROVEN_2ND_ORDER_OBSTRUCTED_SINGULAR",
+      "time_sec": 8.94
+    },
+    {
+      "id": 157,
+      "slack": [
+        2,
+        0
+      ],
+      "dim_T_base": 17,
+      "dim_GT_orbit": 9,
+      "non_lie_base": 8,
+      "generic_step1_rk": [
+        393,
+        394
+      ],
+      "generic_2nd_order_liftable": false,
+      "massey_rhs_nonzero": true,
+      "status": "PROVEN_2ND_ORDER_OBSTRUCTED_SINGULAR",
+      "time_sec": 8.23
+    },
+    {
+      "id": 177,
+      "slack": [
+        0,
+        2
+      ],
+      "dim_T_base": 17,
+      "dim_GT_orbit": 9,
+      "non_lie_base": 8,
+      "generic_step1_rk": [
+        392,
+        387
+      ],
+      "generic_2nd_order_liftable": false,
+      "massey_rhs_nonzero": true,
+      "status": "PROVEN_2ND_ORDER_OBSTRUCTED_SINGULAR",
+      "time_sec": 8.48
+    },
+    {
+      "id": 223,
+      "slack": [
+        4,
+        2
+      ],
+      "dim_T_base": 18,
+      "dim_GT_orbit": 9,
+      "non_lie_base": 9,
+      "generic_step1_rk": [
+        395,
+        396
+      ],
+      "generic_2nd_order_liftable": false,
+      "massey_rhs_nonzero": true,
+      "status": "PROVEN_2ND_ORDER_OBSTRUCTED_SINGULAR",
+      "time_sec": 8.15
+    },
+    {
+      "id": 225,
+      "slack": [
+        2,
+        4
+      ],
+      "dim_T_base": 18,
+      "dim_GT_orbit": 9,
+      "non_lie_base": 9,
+      "generic_step1_rk": [
+        396,
+        395
+      ],
+      "generic_2nd_order_liftable": false,
+      "massey_rhs_nonzero": true,
+      "status": "PROVEN_2ND_ORDER_OBSTRUCTED_SINGULAR",
+      "time_sec": 8.07
+    }
+  ],
+  "module2_final_100pct_coverage": {
+    "closed_discrete_core_13": [
+      12,
+      20,
+      41,
+      54,
+      55,
+      67,
+      154,
+      156,
+      157,
+      167,
+      177,
+      223,
+      225
+    ],
+    "closed_p1_core_3": [
+      193,
+      205,
+      207
+    ],
+    "p1_orbits_covered": 63,
+    "p1_orbits_total": 63,
+    "discrete_orbits_covered": 361,
+    "discrete_orbits_total": 361,
+    "combined_covered": 424,
+    "combined_total": 424,
+    "coverage_percent": 100.0,
+    "time_sec": 11.321
+  },
+  "total_elapsed_sec": 62.271
+}

@@ -1,0 +1,124 @@
+{
+  "author": "Vishnu Kumar Panchal",
+  "theorems_proven": [
+    "P1g#193 (mirror P1g#205): C_2 cut out by 1 eq (c4*c6=0); L_1 (c6=0) is 3rd-order Massey obstructed (mod t^4 == False); L_0 lifts as formal series.",
+    "P1g#207 (self-mirror): C_2 cut out by 4 eqs (c1..4*c5=0); L_1 is an exact degree-1 arc locked at sat=(7,7) (10D Lie + 1D P^1); L_0 lifts as formal series.",
+    "D#157 (mirror D#177): C_2 cut out by 7 linear-factored eqs (3 linear components); L_0 (deg-4, 15D) and L_2 (deg-3, 12D) are exact rigid G_T-orbits locked at sat=(6,6) (0 non-Lie); L_1 lifts as formal series.",
+    "D#223 (mirror D#225): C_2 collapses to c8=0 and 1 irreducible 7D quadric Q_0 (formal series).",
+    "D#154 (mirror D#167): C_2 cut out by 47 exact quadratic equations (42 pure monomials) in A^16."
+  ],
+  "symmetry_classes": {
+    "P1g#193": {
+      "K": 8,
+      "num_eqs": 1,
+      "mirror": "P1g#205",
+      "branches": [
+        {
+          "component": "L_0 (c4=0, dim 7)",
+          "status": "LIFTS_TO_MOD_T6_FORMAL_SERIES",
+          "time_sec": 4.08
+        },
+        {
+          "component": "L_1 (c6=0, dim 7)",
+          "status": "PROVEN_OBSTRUCTED_AT_ORDER_3",
+          "obstructed_order": 3,
+          "shift_rank": 1,
+          "time_sec": 1.77
+        }
+      ]
+    },
+    "P1g#207": {
+      "K": 6,
+      "num_eqs": 4,
+      "mirror": "self",
+      "branches": [
+        {
+          "component": "L_0 (c5=0, dim 5)",
+          "status": "LIFTS_TO_MOD_T6_FORMAL_SERIES",
+          "time_sec": 4.06
+        },
+        {
+          "component": "L_1 (c1..4=0, dim 2)",
+          "status": "PROVEN_EXACT_DEG1_ARC",
+          "rk": [
+            387,
+            387
+          ],
+          "sat_defect": [
+            7,
+            7
+          ],
+          "dim_T": 11,
+          "dim_GT_orbit": 10,
+          "non_lie": 1,
+          "time_sec": 0.52
+        }
+      ]
+    },
+    "D#157": {
+      "K": 8,
+      "num_eqs": 7,
+      "mirror": "D#177",
+      "branches": [
+        {
+          "component": "L_0 (dim 6)",
+          "status": "PROVEN_EXACT_DEG4_ARC_RIGID_ORBIT",
+          "arc_degree": 4,
+          "rk": [
+            386,
+            388
+          ],
+          "sat_defect": [
+            6,
+            6
+          ],
+          "dim_T": 15,
+          "dim_GT_orbit": 15,
+          "non_lie": 0,
+          "time_sec": 3.72
+        },
+        {
+          "component": "L_1 (dim 5)",
+          "status": "LIFTS_TO_MOD_T6_FORMAL_SERIES",
+          "time_sec": 5.1
+        },
+        {
+          "component": "L_2 (dim 3)",
+          "status": "PROVEN_EXACT_DEG3_ARC_RIGID_ORBIT",
+          "arc_degree": 3,
+          "rk": [
+            386,
+            388
+          ],
+          "sat_defect": [
+            6,
+            6
+          ],
+          "dim_T": 12,
+          "dim_GT_orbit": 12,
+          "non_lie": 0,
+          "time_sec": 2.55
+        }
+      ]
+    },
+    "D#223": {
+      "K": 9,
+      "num_eqs": 6,
+      "mirror": "D#225",
+      "branches": [
+        {
+          "component": "Q_0 (c8=0, c1^2+c1*c7+c5*c6=0, dim 7)",
+          "status": "LIFTS_TO_MOD_T6_FORMAL_SERIES",
+          "time_sec": 5.12
+        }
+      ]
+    },
+    "D#154": {
+      "K": 16,
+      "num_eqs": 47,
+      "num_pure_monomials": 42,
+      "mirror": "D#167"
+    }
+  },
+  "total_elapsed_sec": 114.489
+}

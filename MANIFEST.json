@@ -1,0 +1,246 @@
+{
+  "repository_title": "Exact GCT & Border Apolarity Atlas for 3x3 Matrix Multiplication (<3,3,3> at r = 17)",
+  "version": "1.4.0",
+  "author": "Vishnu Kumar Panchal",
+  "email": "vishnu.eibil@gmail.com",
+  "location": "Kota, Rajasthan, India",
+  "year": 2026,
+  "stages_covered": "Stages 1 through 9 (22 Provers, 21 Pre-Generated Certificates)",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5884,
+      "sha256": "66b524dfb139c46e6a52d4b3cf5c1ae21bb37ae0e656c93a8638017a7f11a511"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1077,
+      "sha256": "7fab44293a04f3938829d85b8a4543f41104cafe74bd7fda4d7bb9d9f58e749c"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 550,
+      "sha256": "3f9283973f109989bf8f64119eaa7cf43139b34eba8928df2427ac9812a525a8"
+    },
+    {
+      "path": "run_all_gct_stages.py",
+      "bytes": 3709,
+      "sha256": "0a997de0c18aea02bdb99b5021fd8c16b5da957888e30d0a004c1a32bf9daaa5"
+    },
+    {
+      "path": "provers/gct_lab_stage1.py",
+      "bytes": 19570,
+      "sha256": "c4cb926a394196683a2eef3436da55b8f3aea7860736421e0009307e9f0b5f85"
+    },
+    {
+      "path": "provers/gct_lab_stage2_track_b.py",
+      "bytes": 27553,
+      "sha256": "435df4c0ac48fa21fb1aca0d4f958cfc3ddb9492697066b2c3103fc3fb5d6440"
+    },
+    {
+      "path": "provers/gct_lab_stage3_frontier1.py",
+      "bytes": 28828,
+      "sha256": "1dd8350312201d6260498239e9b33589676b1a068e596773e27d29b66870d70f"
+    },
+    {
+      "path": "provers/gct_lab_stage4_333_frontier.py",
+      "bytes": 27191,
+      "sha256": "dce6e8b4fad1ab7267876ad6c138920aa900ff837d6f36900c93893b970d472d"
+    },
+    {
+      "path": "provers/gct_lab_stage5_2_smoothability.py",
+      "bytes": 45075,
+      "sha256": "da0d9271a495fe44b2257d12a611455480238e9e28d2607b8dd16a5aa54d8f2d"
+    },
+    {
+      "path": "provers/gct_lab_stage5_3_nonsmoothability.py",
+      "bytes": 40651,
+      "sha256": "47c9ce56e36e985d09e43efc8d927ad71d3dbf228e22931f95ce41fc14f1fa4b"
+    },
+    {
+      "path": "provers/gct_lab_stage5_4_closure.py",
+      "bytes": 22790,
+      "sha256": "3ffb6643698922156727be134fabd82950d142a82c50e1f619886495c56e04fe"
+    },
+    {
+      "path": "provers/gct_lab_stage5_r17_attack.py",
+      "bytes": 45837,
+      "sha256": "be5d57e501ed841e262bddfc8d45f66638825c054742d6e8935b021a627eb8d2"
+    },
+    {
+      "path": "provers/gct_lab_stage6_2_active_smoothability.py",
+      "bytes": 23418,
+      "sha256": "cea04f1efb44a951a1f1c5a3f7d325219cb4d540e70d547c65eef68dbf848f79"
+    },
+    {
+      "path": "provers/gct_lab_stage6_3_p1_and_orbits_closure.py",
+      "bytes": 34878,
+      "sha256": "8e13ffa23c736d2df2474f11deea5c3cd8cd49113b586eb5f53db2c176306b36"
+    },
+    {
+      "path": "provers/gct_lab_stage6_4_hub_and_p1_closure.py",
+      "bytes": 30001,
+      "sha256": "ea8324c84ec7fc3bce423b771521b18ccd8bf530d49f8451f81ff07a99497f76"
+    },
+    {
+      "path": "provers/gct_lab_stage6_5_final_7_orbits_closure.py",
+      "bytes": 28594,
+      "sha256": "2dd3e3e3ca2e37647af5138583e081d056053375142860dab4f24135a152e8f3"
+    },
+    {
+      "path": "provers/gct_lab_stage6_r17_global_map.py",
+      "bytes": 38759,
+      "sha256": "2c3bd16d868dbd18db1b96d562b82afb660bdbe8135b0e7dc7f32fccf8966259"
+    },
+    {
+      "path": "provers/gct_lab_stage7_parametric_and_multiprime.py",
+      "bytes": 34273,
+      "sha256": "ca8ad70317f8932213762ce85b2ebf269bbd40ca248c3ce1aa95875b58139a5d"
+    },
+    {
+      "path": "provers/gct_lab_stage8_2_qc_rational_closure.py",
+      "bytes": 20128,
+      "sha256": "7fedde27ea82d79ff0849b315fcc7c3cf11dfb4dcf99d724c6cc7136f0ebce46"
+    },
+    {
+      "path": "provers/gct_lab_stage8_3_d41_d67_closure.py",
+      "bytes": 28826,
+      "sha256": "8e999fee8c36aad426d2f0351f0b77b548fb2185b117c8425092046d41f19ba6"
+    },
+    {
+      "path": "provers/gct_lab_stage8_4_final_orbits_and_p1_closure.py",
+      "bytes": 29687,
+      "sha256": "ab09cbb03ae385d34cb6c87e82e160a998ddcc38581b8dc6d835dfae1b62e583"
+    },
+    {
+      "path": "provers/gct_lab_stage8_5_pade_and_final_closures.py",
+      "bytes": 30530,
+      "sha256": "573c5af2173a377bd2d6924eade921cab243f03fac4ba073d8965a70102b4ecd"
+    },
+    {
+      "path": "provers/gct_lab_stage8_7_d223_q0_exact_conic.py",
+      "bytes": 19519,
+      "sha256": "2be0e8fc92142593653739476506712915bffd6097e72f8ea037c70c720a9bbd"
+    },
+    {
+      "path": "provers/gct_lab_stage8_8_p1_poles_and_207_closure.py",
+      "bytes": 17889,
+      "sha256": "6b221b652d16976f160f2a50266790f6929236fcb385b163ca0b1ee92ba8cf9b"
+    },
+    {
+      "path": "provers/gct_lab_stage8_higher_order_massey.py",
+      "bytes": 28676,
+      "sha256": "5f028e212e1675ddf672033502424d2bf8996cd343b3ad8edac9ff63e24c24bd"
+    },
+    {
+      "path": "provers/gct_lab_stage9_exact_qq_certificate.py",
+      "bytes": 8380,
+      "sha256": "965d32ef17a7131e3469a1b5b67be50cf89b9fcb12dfeb7c9b26aa425ee1ff05"
+    },
+    {
+      "path": "certificates/gct_stage1_report.json",
+      "bytes": 8568,
+      "sha256": "de69bf32af79eae6a42e79c03d8ac3f9717cc7ad03ac103cfcb41ddb3ac17db8"
+    },
+    {
+      "path": "certificates/gct_stage2_track_b_report.json",
+      "bytes": 11726,
+      "sha256": "8dbb40affe2e7a6c2ab606d5ea23d7e6eac938303a8b5cef89be51d0bfed6f97"
+    },
+    {
+      "path": "certificates/gct_stage3_frontier1_report.json",
+      "bytes": 12251,
+      "sha256": "2e9a398c76d4eeed6b3c1405f2ec3f71920b908ae347de7356c28e8bc9588a30"
+    },
+    {
+      "path": "certificates/gct_stage4_333_frontier_report.json",
+      "bytes": 2420,
+      "sha256": "87575add2fab7498ae3caaf09f43c436cdde3eb3c697da6d8f97b99d8e8d8704"
+    },
+    {
+      "path": "certificates/gct_stage5_3_nonsmoothability_report.json",
+      "bytes": 12955,
+      "sha256": "253fb64f7b41f42ad6ec0cd85fedad8179c3c8f922fa789dbcb60674625c8607"
+    },
+    {
+      "path": "certificates/gct_stage5_4_closure_report.json",
+      "bytes": 4368,
+      "sha256": "4a14fb08f661df21d6753699ccb777357b201d4d436e58a6c5690a17812411e5"
+    },
+    {
+      "path": "certificates/gct_stage5_r17_attack_report.json",
+      "bytes": 5645,
+      "sha256": "6404a67e274d19de3cc31df7e7660a4144e5843cd281f46f1b865483b1cdf849"
+    },
+    {
+      "path": "certificates/gct_stage6_2_active_smoothability_report.json",
+      "bytes": 13880,
+      "sha256": "98c98d4905b10c7ef1237b8e0f72e42a91362d581ea8a0f320e494379c02cbeb"
+    },
+    {
+      "path": "certificates/gct_stage6_3_p1_and_orbits_closure_report.json",
+      "bytes": 5180,
+      "sha256": "0a01d6ece707706441c22490d58a26f06e39c4d592de9b744588d5bc195c208b"
+    },
+    {
+      "path": "certificates/gct_stage6_4_hub_and_p1_closure_report.json",
+      "bytes": 3806,
+      "sha256": "f6c712671e62b90e31488c8372f911a447ab6524bf81b329564face1192009a3"
+    },
+    {
+      "path": "certificates/gct_stage6_5_final_7_orbits_closure_report.json",
+      "bytes": 3194,
+      "sha256": "691283be2f5e9426eae85f74134ebcd1595a1a98534667774a5c630bf50dd21f"
+    },
+    {
+      "path": "certificates/gct_stage6_r17_global_map_report.json",
+      "bytes": 4566,
+      "sha256": "b0550a013e98deb2f66361f98dfad92c5cbe17bd5e8f6e2e8c4000848b3562b1"
+    },
+    {
+      "path": "certificates/gct_stage7_parametric_and_multiprime_report.json",
+      "bytes": 15648,
+      "sha256": "77539e11dbeff9a07b90b33f6268f61734905ac709af8988e519b87b59075db7"
+    },
+    {
+      "path": "certificates/gct_stage8_2_qc_rational_closure_report.json",
+      "bytes": 1476,
+      "sha256": "a09a3f570c0c1ee699715ae820aa3aa676ff6ed02e6dafe0dc30b7f5e39ad497"
+    },
+    {
+      "path": "certificates/gct_stage8_3_d41_d67_closure_report.json",
+      "bytes": 1776,
+      "sha256": "a314bb9004cf328c8ef0eb5d4ab626ee1323f5260df2cfda95e6bfdb4183ca34"
+    },
+    {
+      "path": "certificates/gct_stage8_4_final_orbits_and_p1_closure_report.json",
+      "bytes": 3437,
+      "sha256": "3e47514b7d2e793dc908165245c8fc0c6c0a9c7aa974106f041963ed0151f2ed"
+    },
+    {
+      "path": "certificates/gct_stage8_5_pade_and_final_closures_report.json",
+      "bytes": 2693,
+      "sha256": "3ae22100d27e0cb0dc415367d90b6db7b3f9d1d535a3815809cada8ab9486895"
+    },
+    {
+      "path": "certificates/gct_stage8_7_d223_q0_exact_conic_report.json",
+      "bytes": 2904,
+      "sha256": "0f6dd5a4522444692c89224aeeadd0338223356cc125569eb569c0caa7170532"
+    },
+    {
+      "path": "certificates/gct_stage8_8_p1_poles_and_207_closure_report.json",
+      "bytes": 7712,
+      "sha256": "fef5461f167df66c9a44a319bc0ffe4574ca178c273c91e7e15dcc58c299f1cb"
+    },
+    {
+      "path": "certificates/gct_stage8_higher_order_massey_report.json",
+      "bytes": 2962,
+      "sha256": "a1cc59a4f56edcf235b5249689dd024a0c309da0b57ba72285f67d180d6397a5"
+    },
+    {
+      "path": "certificates/gct_stage9_exact_qq_certificate.json",
+      "bytes": 975,
+      "sha256": "a2b871cf63f15be952a28b6621881823ed73d787abe6dd9a10b4004c400fd8f4"
+    }
+  ]
+}

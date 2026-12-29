@@ -1,0 +1,62 @@
+{
+  "author": "Vishnu Kumar Panchal",
+  "theorems_proven": [
+    "C_2(D#41) subset A^15 is cut out by 12 linear-factored quadratic equations decomposing into EXACTLY 2 maximal linear components: L_0 (dim 13) and L_1 (dim 9).",
+    "L_0 (dim 13) is formally 3rd-order Massey obstructed (mod t^4 == False, shift_rk = 2).",
+    "L_1 (dim 9) lifts to an exact degree-4 polynomial arc landing on a smooth, isolated, rigid 18D G_T-orbit (rk=(388,387), sat=(9,6), dim T = 18 == Lie, 0 non-Lie).",
+    "D#41 & transpose mirror D#67 are 2 / 2 (100.0%) formally base-closed; combined with #156 (16/16), D#20/D#55 (5/5), and base-rigid D#12/D#54, 7 core discrete hubs are formally closed (354 / 361 = 98.1% of pure discrete orbits)."
+  ],
+  "module1_cone_D41": {
+    "K": 15,
+    "num_quadratic_eqs": 12,
+    "components": [
+      "L_0 (dim 13)",
+      "L_1 (dim 9)"
+    ],
+    "time_sec": 37.773
+  },
+  "module2_D41_closure": [
+    {
+      "component": "L_0 (dim 13 linear)",
+      "status": "PROVEN_OBSTRUCTED_AT_ORDER_3",
+      "obstructed_order": 3,
+      "shift_rank": 2,
+      "time_sec": 3.49
+    },
+    {
+      "component": "L_1 (dim  9 linear)",
+      "status": "PROVEN_EXACT_DEG4_ARC_RIGID_ORBIT",
+      "arc_degree": 4,
+      "rk": [
+        388,
+        387
+      ],
+      "sat_defect": [
+        9,
+        6
+      ],
+      "dim_T": 18,
+      "dim_GT_orbit": 18,
+      "non_lie": 0,
+      "time_sec": 6.41
+    }
+  ],
+  "module3_mirror_D67_and_rigid": {
+    "D67_K": 15,
+    "D67_num_eqs": 12,
+    "rigid_pair": {
+      "D#12": {
+        "dim_T_base": 6,
+        "dim_GT_orbit": 6,
+        "non_lie": 0
+      },
+      "D#54": {
+        "dim_T_base": 6,
+        "dim_GT_orbit": 6,
+        "non_lie": 0
+      }
+    },
+    "time_sec": 35.892
+  },
+  "total_elapsed_sec": 83.652
+}

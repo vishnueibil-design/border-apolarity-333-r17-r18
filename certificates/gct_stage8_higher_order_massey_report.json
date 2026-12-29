@@ -1,0 +1,115 @@
+{
+  "author": "Vishnu Kumar Panchal",
+  "theorems_proven": [
+    "C_2(D#20) subset A^17 is cut out by exactly 32 independent quadratic equations (21 pure monomials, 10 factored binomials, 1 rank-4 quadric) and decomposes into 5 maximal irreducible components: Q_A (dim 11), Q_B (dim 8), Q_C (dim 8), L_2 (dim 8), L_7 (dim 5).",
+    "Q_A (dim 11 quadric) is formally 3rd-order Massey obstructed (mod t^4 == False over all 26D homogeneous shifts).",
+    "L_2 (deg 1, 17D, sat=(9,6)), L_7 (deg 2, 14D, sat=(9,3)), and Q_B (deg 4, 17D, sat=(9,3)) are exact polynomial arcs landing on smooth, isolated, rigid G_T-orbits (0 non-Lie directions) -> 100% non-smoothable by Jacobian Criterion.",
+    "4 / 5 irreducible components of C_2(D#20) (and by transpose mirror, D#55) are formally closed; only Q_C remains as a formal power-series branch."
+  ],
+  "module1_cone_D20": {
+    "K": 17,
+    "num_monomials": 153,
+    "num_quadratic_eqs": 32,
+    "num_pure_monomial_eqs": 21,
+    "time_sec": 33.97
+  },
+  "module2_5_components_closure": [
+    {
+      "component": "Q_A (dim 11 quadric)",
+      "status": "PROVEN_OBSTRUCTED_AT_ORDER_3",
+      "obstructed_order": 3,
+      "shift_rank": 6,
+      "time_sec": 2.51
+    },
+    {
+      "component": "L_2 (dim  8 linear)",
+      "status": "PROVEN_EXACT_DEG1_ARC_RIGID_ORBIT",
+      "arc_degree": 1,
+      "sat_defect": [
+        9,
+        6
+      ],
+      "dim_T": 17,
+      "dim_GT_orbit": 17,
+      "non_lie": 0,
+      "time_sec": 0.54
+    },
+    {
+      "component": "L_7 (dim  5 linear)",
+      "status": "PROVEN_EXACT_DEG2_ARC_RIGID_ORBIT",
+      "arc_degree": 2,
+      "sat_defect": [
+        9,
+        3
+      ],
+      "dim_T": 14,
+      "dim_GT_orbit": 14,
+      "non_lie": 0,
+      "time_sec": 1.29
+    },
+    {
+      "component": "Q_B (dim  8 quadric)",
+      "status": "PROVEN_EXACT_DEG4_ARC_RIGID_ORBIT",
+      "arc_degree": 4,
+      "sat_defect": [
+        9,
+        3
+      ],
+      "dim_T": 17,
+      "dim_GT_orbit": 17,
+      "non_lie": 0,
+      "order_log": [
+        {
+          "order": 3,
+          "partial_sum_rk": [
+            389,
+            391
+          ]
+        },
+        {
+          "order": 4,
+          "partial_sum_rk": [
+            388,
+            388
+          ]
+        }
+      ],
+      "time_sec": 7.8
+    },
+    {
+      "component": "Q_C (dim  8 quadric)",
+      "status": "LIFTS_TO_MOD_T6_FORMAL_SERIES",
+      "order_log": [
+        {
+          "order": 3,
+          "partial_sum_rk": [
+            389,
+            391
+          ]
+        },
+        {
+          "order": 4,
+          "partial_sum_rk": [
+            389,
+            391
+          ]
+        },
+        {
+          "order": 5,
+          "partial_sum_rk": [
+            389,
+            391
+          ]
+        }
+      ],
+      "time_sec": 10.81
+    }
+  ],
+  "module3_mirror_D55": {
+    "K": 17,
+    "num_quadratic_eqs": 32,
+    "num_pure_monomial_eqs": 23,
+    "time_sec": 33.64
+  },
+  "total_elapsed_sec": 90.563
+}

@@ -1,0 +1,240 @@
+{
+  "master_16_pair_closure": {
+    "rigid_15D_non_smoothable_O15": [
+      [
+        0,
+        2
+      ]
+    ],
+    "smooth_18D_non_smoothable_C18": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "2nd_order_massey_obstructed_singular_8_of_8": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "slack_positive_unsaturated_linear_3": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "total_pairs_accounted": 16
+  },
+  "module1_massey_8_singular_pairs": {
+    "obstructed_count": 8,
+    "total": 8,
+    "pairs": [
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "dim_T_apolar": 18,
+        "non_lie_dim": 9,
+        "generic_2nd_order_liftable": false,
+        "massey_rhs_nonzero": true,
+        "status": "2ND_ORDER_OBSTRUCTED_SINGULAR",
+        "time_sec": 9.65
+      },
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "dim_T_apolar": 17,
+        "non_lie_dim": 8,
+        "generic_2nd_order_liftable": false,
+        "massey_rhs_nonzero": true,
+        "status": "2ND_ORDER_OBSTRUCTED_SINGULAR",
+        "time_sec": 10.41
+      },
+      {
+        "pair": [
+          1,
+          1
+        ],
+        "dim_T_apolar": 19,
+        "non_lie_dim": 10,
+        "generic_2nd_order_liftable": false,
+        "massey_rhs_nonzero": true,
+        "status": "2ND_ORDER_OBSTRUCTED_SINGULAR",
+        "time_sec": 9.9
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "dim_T_apolar": 18,
+        "non_lie_dim": 9,
+        "generic_2nd_order_liftable": false,
+        "massey_rhs_nonzero": true,
+        "status": "2ND_ORDER_OBSTRUCTED_SINGULAR",
+        "time_sec": 10.01
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "dim_T_apolar": 21,
+        "non_lie_dim": 12,
+        "generic_2nd_order_liftable": false,
+        "massey_rhs_nonzero": true,
+        "status": "2ND_ORDER_OBSTRUCTED_SINGULAR",
+        "time_sec": 10.14
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "dim_T_apolar": 17,
+        "non_lie_dim": 8,
+        "generic_2nd_order_liftable": false,
+        "massey_rhs_nonzero": true,
+        "status": "2ND_ORDER_OBSTRUCTED_SINGULAR",
+        "time_sec": 11.07
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "dim_T_apolar": 19,
+        "non_lie_dim": 10,
+        "generic_2nd_order_liftable": false,
+        "massey_rhs_nonzero": true,
+        "status": "2ND_ORDER_OBSTRUCTED_SINGULAR",
+        "time_sec": 9.94
+      },
+      {
+        "pair": [
+          3,
+          3
+        ],
+        "dim_T_apolar": 17,
+        "non_lie_dim": 8,
+        "generic_2nd_order_liftable": false,
+        "massey_rhs_nonzero": true,
+        "status": "2ND_ORDER_OBSTRUCTED_SINGULAR",
+        "time_sec": 10.14
+      }
+    ],
+    "time_sec": 81.26
+  },
+  "module2_slack_positive_3_pairs": {
+    "pairs": [
+      {
+        "pair": [
+          0,
+          0
+        ],
+        "dim_T_apolar": 13,
+        "non_lie_dim": 4,
+        "rk_step1": [
+          388,
+          387
+        ],
+        "sat_defect_step1": [
+          6,
+          7
+        ],
+        "lie_orbit_step1": 13,
+        "generic_2nd_order_liftable": true
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "dim_T_apolar": 13,
+        "non_lie_dim": 4,
+        "rk_step1": [
+          387,
+          388
+        ],
+        "sat_defect_step1": [
+          7,
+          6
+        ],
+        "lie_orbit_step1": 13,
+        "generic_2nd_order_liftable": true
+      },
+      {
+        "pair": [
+          3,
+          0
+        ],
+        "dim_T_apolar": 11,
+        "non_lie_dim": 2,
+        "rk_step1": [
+          387,
+          387
+        ],
+        "sat_defect_step1": [
+          7,
+          7
+        ],
+        "lie_orbit_step1": 10,
+        "generic_2nd_order_liftable": true
+      }
+    ],
+    "time_sec": 31.48
+  },
+  "total_elapsed_sec": 113.034
+}

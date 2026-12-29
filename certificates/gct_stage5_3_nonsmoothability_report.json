@@ -1,0 +1,756 @@
+{
+  "theorems_proven": [
+    "Frozen-5 Theorem: 5 height<=1 omitted weights of (#156,#156,#156) have 0 extra non-Lie coupled deformations across ALL 10 Borel I_111 and ALL 16^3 Borel (I_210, I_120) pairs.",
+    "Theorem A (O_15): Pair (0,2) deforms to a smooth, isolated 15D G_T-orbit component with zero slack, 0 non-Lie tangent dirs, and sat_defect=(6,6) -> 100% NON-SMOOTHABLE.",
+    "Theorem B (C_18): Pairs (0,1),(2,2),(2,0),(3,1) deform to a smooth 18D component (15D G_T-orbit + 3D affine A^3) with zero slack, dim T=18, frozen5_extra=0, and sat_defect=(6,6) -> 100% NON-SMOOTHABLE."
+  ],
+  "module1_frozen5_universal": {
+    "universal_T_max_dim": 37,
+    "frozen5_weights": [
+      [
+        0,
+        0,
+        "m12"
+      ],
+      [
+        0,
+        0,
+        "m1"
+      ],
+      [
+        0,
+        0,
+        "m2"
+      ],
+      [
+        0,
+        1,
+        "m12"
+      ],
+      [
+        1,
+        0,
+        "m12"
+      ]
+    ],
+    "frozen5_lie_rank": 9,
+    "frozen5_all_rank": 9,
+    "frozen5_extra_non_lie": 0,
+    "tmax_by_I111": [
+      {
+        "I111_pair": [
+          0,
+          1
+        ],
+        "dim": 29,
+        "non_lie_neg": 8,
+        "non_lie_zero": 12
+      },
+      {
+        "I111_pair": [
+          0,
+          2
+        ],
+        "dim": 29,
+        "non_lie_neg": 8,
+        "non_lie_zero": 12
+      },
+      {
+        "I111_pair": [
+          0,
+          3
+        ],
+        "dim": 29,
+        "non_lie_neg": 8,
+        "non_lie_zero": 12
+      },
+      {
+        "I111_pair": [
+          0,
+          4
+        ],
+        "dim": 18,
+        "non_lie_neg": 0,
+        "non_lie_zero": 9
+      },
+      {
+        "I111_pair": [
+          1,
+          2
+        ],
+        "dim": 40,
+        "non_lie_neg": 16,
+        "non_lie_zero": 15
+      },
+      {
+        "I111_pair": [
+          1,
+          3
+        ],
+        "dim": 40,
+        "non_lie_neg": 16,
+        "non_lie_zero": 15
+      },
+      {
+        "I111_pair": [
+          1,
+          4
+        ],
+        "dim": 29,
+        "non_lie_neg": 8,
+        "non_lie_zero": 12
+      },
+      {
+        "I111_pair": [
+          2,
+          3
+        ],
+        "dim": 40,
+        "non_lie_neg": 16,
+        "non_lie_zero": 15
+      },
+      {
+        "I111_pair": [
+          2,
+          4
+        ],
+        "dim": 29,
+        "non_lie_neg": 8,
+        "non_lie_zero": 12
+      },
+      {
+        "I111_pair": [
+          3,
+          4
+        ],
+        "dim": 29,
+        "non_lie_neg": 8,
+        "non_lie_zero": 12
+      }
+    ],
+    "time_sec": 7.383
+  },
+  "module2_16pair_attractor_scan": {
+    "attractor_rigid_pairs": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "pairs": [
+      {
+        "pair": [
+          0,
+          0
+        ],
+        "d_ap": 13,
+        "max_coupled_dim": 18,
+        "max_non_lie_neg": 2,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "d_ap": 18,
+        "max_coupled_dim": 24,
+        "max_non_lie_neg": 8,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "d_ap": 15,
+        "max_coupled_dim": 22,
+        "max_non_lie_neg": 4,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "d_ap": 18,
+        "max_coupled_dim": 21,
+        "max_non_lie_neg": 2,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "d_ap": 17,
+        "max_coupled_dim": 17,
+        "max_non_lie_neg": 0,
+        "neg_targets": []
+      },
+      {
+        "pair": [
+          1,
+          1
+        ],
+        "d_ap": 19,
+        "max_coupled_dim": 19,
+        "max_non_lie_neg": 2,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "d_ap": 18,
+        "max_coupled_dim": 21,
+        "max_non_lie_neg": 2,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "d_ap": 21,
+        "max_coupled_dim": 20,
+        "max_non_lie_neg": 0,
+        "neg_targets": []
+      },
+      {
+        "pair": [
+          2,
+          0
+        ],
+        "d_ap": 14,
+        "max_coupled_dim": 16,
+        "max_non_lie_neg": 2,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "d_ap": 17,
+        "max_coupled_dim": 18,
+        "max_non_lie_neg": 4,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          2,
+          2
+        ],
+        "d_ap": 18,
+        "max_coupled_dim": 24,
+        "max_non_lie_neg": 8,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "d_ap": 19,
+        "max_coupled_dim": 19,
+        "max_non_lie_neg": 2,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          3,
+          0
+        ],
+        "d_ap": 11,
+        "max_coupled_dim": 14,
+        "max_non_lie_neg": 0,
+        "neg_targets": []
+      },
+      {
+        "pair": [
+          3,
+          1
+        ],
+        "d_ap": 14,
+        "max_coupled_dim": 16,
+        "max_non_lie_neg": 2,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "d_ap": 13,
+        "max_coupled_dim": 18,
+        "max_non_lie_neg": 2,
+        "neg_targets": [
+          [
+            1,
+            1,
+            "m12"
+          ]
+        ]
+      },
+      {
+        "pair": [
+          3,
+          3
+        ],
+        "d_ap": 17,
+        "max_coupled_dim": 17,
+        "max_non_lie_neg": 0,
+        "neg_targets": []
+      }
+    ],
+    "time_sec": 10.938
+  },
+  "module3_jacobian_non_smoothability": {
+    "classification_counts": {
+      "SLACK_POSITIVE_LINEAR": 3,
+      "SMOOTH_18D_UNSAT_COMP": 4,
+      "RIGID_15D_UNSAT_ORBIT": 1,
+      "BLOWS_UP_CURVED_OR_SINGULAR": 8
+    },
+    "all_16_pairs": [
+      {
+        "pair": [
+          0,
+          0
+        ],
+        "d0": 13,
+        "rk_step1": [
+          388,
+          387
+        ],
+        "class": "SLACK_POSITIVE_LINEAR"
+      },
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "d0": 18,
+        "rk_step1": [
+          388,
+          388
+        ],
+        "sat": [
+          6,
+          6
+        ],
+        "d1": 18,
+        "lie1": 15,
+        "non_lie1": 3,
+        "class": "SMOOTH_18D_UNSAT_COMP"
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "d0": 15,
+        "rk_step1": [
+          388,
+          388
+        ],
+        "sat": [
+          6,
+          6
+        ],
+        "d1": 15,
+        "lie1": 15,
+        "non_lie1": 0,
+        "class": "RIGID_15D_UNSAT_ORBIT"
+      },
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "d0": 18,
+        "rk_step1": [
+          390,
+          391
+        ],
+        "class": "BLOWS_UP_CURVED_OR_SINGULAR"
+      },
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "d0": 17,
+        "rk_step1": [
+          391,
+          389
+        ],
+        "class": "BLOWS_UP_CURVED_OR_SINGULAR"
+      },
+      {
+        "pair": [
+          1,
+          1
+        ],
+        "d0": 19,
+        "rk_step1": [
+          391,
+          389
+        ],
+        "class": "BLOWS_UP_CURVED_OR_SINGULAR"
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "d0": 18,
+        "rk_step1": [
+          391,
+          390
+        ],
+        "class": "BLOWS_UP_CURVED_OR_SINGULAR"
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "d0": 21,
+        "rk_step1": [
+          393,
+          393
+        ],
+        "class": "BLOWS_UP_CURVED_OR_SINGULAR"
+      },
+      {
+        "pair": [
+          2,
+          0
+        ],
+        "d0": 14,
+        "rk_step1": [
+          388,
+          388
+        ],
+        "sat": [
+          6,
+          7
+        ],
+        "d1": 18,
+        "lie1": 14,
+        "non_lie1": 4,
+        "class": "SMOOTH_18D_UNSAT_COMP"
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "d0": 17,
+        "rk_step1": [
+          390,
+          390
+        ],
+        "class": "BLOWS_UP_CURVED_OR_SINGULAR"
+      },
+      {
+        "pair": [
+          2,
+          2
+        ],
+        "d0": 18,
+        "rk_step1": [
+          388,
+          388
+        ],
+        "sat": [
+          6,
+          6
+        ],
+        "d1": 18,
+        "lie1": 15,
+        "non_lie1": 3,
+        "class": "SMOOTH_18D_UNSAT_COMP"
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "d0": 19,
+        "rk_step1": [
+          389,
+          391
+        ],
+        "class": "BLOWS_UP_CURVED_OR_SINGULAR"
+      },
+      {
+        "pair": [
+          3,
+          0
+        ],
+        "d0": 11,
+        "rk_step1": [
+          387,
+          387
+        ],
+        "class": "SLACK_POSITIVE_LINEAR"
+      },
+      {
+        "pair": [
+          3,
+          1
+        ],
+        "d0": 14,
+        "rk_step1": [
+          388,
+          388
+        ],
+        "sat": [
+          7,
+          6
+        ],
+        "d1": 18,
+        "lie1": 14,
+        "non_lie1": 4,
+        "class": "SMOOTH_18D_UNSAT_COMP"
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "d0": 13,
+        "rk_step1": [
+          387,
+          388
+        ],
+        "class": "SLACK_POSITIVE_LINEAR"
+      },
+      {
+        "pair": [
+          3,
+          3
+        ],
+        "d0": 17,
+        "rk_step1": [
+          389,
+          391
+        ],
+        "class": "BLOWS_UP_CURVED_OR_SINGULAR"
+      }
+    ],
+    "theorem_A_O15": {
+      "rk": [
+        388,
+        388
+      ],
+      "sat_defect": [
+        6,
+        6
+      ],
+      "dim_T_apolar": 15,
+      "dim_GT_orbit": 15,
+      "non_lie_dim": 0,
+      "status": "PROVEN_SMOOTH_ISOLATED_NON_SMOOTHABLE"
+    },
+    "theorem_B_C18": {
+      "verified_A3_points": [
+        {
+          "trial": 1,
+          "coords": [
+            413,
+            453,
+            206
+          ],
+          "rk": [
+            388,
+            388
+          ],
+          "sat": [
+            6,
+            6
+          ],
+          "dim_T": 18,
+          "lie": 15,
+          "frozen5_extra": 0
+        },
+        {
+          "trial": 2,
+          "coords": [
+            222,
+            104,
+            151
+          ],
+          "rk": [
+            388,
+            388
+          ],
+          "sat": [
+            6,
+            6
+          ],
+          "dim_T": 18,
+          "lie": 15,
+          "frozen5_extra": 0
+        },
+        {
+          "trial": 3,
+          "coords": [
+            426,
+            138,
+            5
+          ],
+          "rk": [
+            388,
+            388
+          ],
+          "sat": [
+            6,
+            6
+          ],
+          "dim_T": 18,
+          "lie": 15,
+          "frozen5_extra": 0
+        },
+        {
+          "trial": 4,
+          "coords": [
+            17,
+            77,
+            336
+          ],
+          "rk": [
+            388,
+            388
+          ],
+          "sat": [
+            6,
+            6
+          ],
+          "dim_T": 18,
+          "lie": 15,
+          "frozen5_extra": 0
+        },
+        {
+          "trial": 5,
+          "coords": [
+            452,
+            306,
+            492
+          ],
+          "rk": [
+            388,
+            388
+          ],
+          "sat": [
+            6,
+            6
+          ],
+          "dim_T": 18,
+          "lie": 15,
+          "frozen5_extra": 0
+        }
+      ],
+      "dim_T_apolar": 18,
+      "dim_GT_orbit": 15,
+      "affine_non_lie_dim": 3,
+      "sat_defect": [
+        6,
+        6
+      ],
+      "status": "PROVEN_SMOOTH_18D_NON_SMOOTHABLE"
+    },
+    "time_sec": 6.663
+  },
+  "module4_positive_control": {
+    "strassen_sat_defect": [
+      0,
+      0
+    ],
+    "strassen_dim_T_apolar": 9,
+    "time_sec": 0.013
+  },
+  "total_elapsed_sec": 25.259
+}

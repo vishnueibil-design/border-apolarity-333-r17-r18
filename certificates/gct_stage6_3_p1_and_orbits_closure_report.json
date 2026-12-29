@@ -1,0 +1,303 @@
+{
+  "theorems_proven": [
+    "Only 3/11 full P^1 curves appear in the 63 generic P^1[1:17] surviving (1,1,1) orbits: [193, 205, 207].",
+    "0 / 63 generic P^1[1:17] orbits are killed by (2,1,1)+(1,2,1)+(1,1,2) <= 3628 (rank range [3614 .. 3621]).",
+    "0 / 11 full P^1 curves are saturated at generic [1:17] (min sat_A = 5, min sat_B = 5)."
+  ],
+  "module1_p1_63_orbits_211": {
+    "active_p1_ids_in_63": [
+      193,
+      205,
+      207
+    ],
+    "orbits_tested": 63,
+    "killed_by_211": 0,
+    "min_rk_211": 3614,
+    "max_rk_211": 3621,
+    "time_sec": 16.403
+  },
+  "module2_11_p1_saturation_tangent": {
+    "curves": [
+      {
+        "id": 193,
+        "in_63_generic_orbits": true,
+        "rk": [
+          387,
+          388
+        ],
+        "slack": [
+          1,
+          0
+        ],
+        "sat_defect": [
+          7,
+          7
+        ],
+        "dim_T_base": 17,
+        "dim_GT_orbit": 9,
+        "non_lie_base": 8
+      },
+      {
+        "id": 197,
+        "in_63_generic_orbits": false,
+        "rk": [
+          387,
+          387
+        ],
+        "slack": [
+          1,
+          1
+        ],
+        "sat_defect": [
+          6,
+          6
+        ],
+        "dim_T_base": 15,
+        "dim_GT_orbit": 7,
+        "non_lie_base": 8
+      },
+      {
+        "id": 199,
+        "in_63_generic_orbits": false,
+        "rk": [
+          388,
+          386
+        ],
+        "slack": [
+          0,
+          2
+        ],
+        "sat_defect": [
+          7,
+          5
+        ],
+        "dim_T_base": 17,
+        "dim_GT_orbit": 8,
+        "non_lie_base": 9
+      },
+      {
+        "id": 200,
+        "in_63_generic_orbits": false,
+        "rk": [
+          388,
+          386
+        ],
+        "slack": [
+          0,
+          2
+        ],
+        "sat_defect": [
+          7,
+          6
+        ],
+        "dim_T_base": 14,
+        "dim_GT_orbit": 8,
+        "non_lie_base": 6
+      },
+      {
+        "id": 204,
+        "in_63_generic_orbits": false,
+        "rk": [
+          386,
+          388
+        ],
+        "slack": [
+          2,
+          0
+        ],
+        "sat_defect": [
+          6,
+          7
+        ],
+        "dim_T_base": 14,
+        "dim_GT_orbit": 8,
+        "non_lie_base": 6
+      },
+      {
+        "id": 205,
+        "in_63_generic_orbits": true,
+        "rk": [
+          388,
+          387
+        ],
+        "slack": [
+          0,
+          1
+        ],
+        "sat_defect": [
+          7,
+          7
+        ],
+        "dim_T_base": 17,
+        "dim_GT_orbit": 9,
+        "non_lie_base": 8
+      },
+      {
+        "id": 206,
+        "in_63_generic_orbits": false,
+        "rk": [
+          387,
+          387
+        ],
+        "slack": [
+          1,
+          1
+        ],
+        "sat_defect": [
+          7,
+          6
+        ],
+        "dim_T_base": 17,
+        "dim_GT_orbit": 9,
+        "non_lie_base": 8
+      },
+      {
+        "id": 207,
+        "in_63_generic_orbits": true,
+        "rk": [
+          387,
+          387
+        ],
+        "slack": [
+          1,
+          1
+        ],
+        "sat_defect": [
+          7,
+          7
+        ],
+        "dim_T_base": 15,
+        "dim_GT_orbit": 9,
+        "non_lie_base": 6
+      },
+      {
+        "id": 212,
+        "in_63_generic_orbits": false,
+        "rk": [
+          386,
+          388
+        ],
+        "slack": [
+          2,
+          0
+        ],
+        "sat_defect": [
+          5,
+          7
+        ],
+        "dim_T_base": 17,
+        "dim_GT_orbit": 8,
+        "non_lie_base": 9
+      },
+      {
+        "id": 214,
+        "in_63_generic_orbits": false,
+        "rk": [
+          387,
+          387
+        ],
+        "slack": [
+          1,
+          1
+        ],
+        "sat_defect": [
+          6,
+          6
+        ],
+        "dim_T_base": 20,
+        "dim_GT_orbit": 9,
+        "non_lie_base": 11
+      },
+      {
+        "id": 215,
+        "in_63_generic_orbits": false,
+        "rk": [
+          387,
+          387
+        ],
+        "slack": [
+          1,
+          1
+        ],
+        "sat_defect": [
+          6,
+          7
+        ],
+        "dim_T_base": 17,
+        "dim_GT_orbit": 9,
+        "non_lie_base": 8
+      }
+    ],
+    "time_sec": 6.33
+  },
+  "module3_orbit_coverage": {
+    "closed_core_ids": [
+      20,
+      55,
+      156
+    ],
+    "discrete_orbits_total": 361,
+    "discrete_orbits_touching_core": 253,
+    "discrete_orbits_untouched": 108,
+    "p1_orbits_total": 63,
+    "p1_orbits_touching_core": 44,
+    "p1_orbits_untouched": 19,
+    "top_10_discrete_by_orbit_freq": [
+      [
+        156,
+        138
+      ],
+      [
+        20,
+        75
+      ],
+      [
+        55,
+        75
+      ],
+      [
+        12,
+        56
+      ],
+      [
+        54,
+        56
+      ],
+      [
+        41,
+        43
+      ],
+      [
+        67,
+        43
+      ],
+      [
+        154,
+        36
+      ],
+      [
+        167,
+        36
+      ],
+      [
+        109,
+        33
+      ]
+    ],
+    "active_p1_by_orbit_freq": [
+      [
+        193,
+        22
+      ],
+      [
+        205,
+        22
+      ],
+      [
+        207,
+        19
+      ]
+    ]
+  },
+  "total_elapsed_sec": 29.222
+}

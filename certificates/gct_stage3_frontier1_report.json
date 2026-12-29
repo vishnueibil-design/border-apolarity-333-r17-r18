@@ -1,0 +1,626 @@
+{
+  "module1_koszul_flattenings": {
+    "square_nnn": {
+      "<2,2,2>": {
+        "n": 2,
+        "p": 1,
+        "a_proj": 3,
+        "reduced_shape": [
+          6,
+          6
+        ],
+        "full_shape": [
+          12,
+          12
+        ],
+        "exact_rank": 12,
+        "rank1_ub": 2,
+        "proven_lower_bound": 6,
+        "time_sec": 0.0004
+      },
+      "<3,3,3>": {
+        "n": 3,
+        "p": 2,
+        "a_proj": 5,
+        "reduced_shape": [
+          30,
+          30
+        ],
+        "full_shape": [
+          90,
+          90
+        ],
+        "exact_rank": 90,
+        "rank1_ub": 6,
+        "proven_lower_bound": 15,
+        "time_sec": 0.0011
+      },
+      "<4,4,4>": {
+        "n": 4,
+        "p": 3,
+        "a_proj": 7,
+        "reduced_shape": [
+          140,
+          140
+        ],
+        "full_shape": [
+          560,
+          560
+        ],
+        "exact_rank": 560,
+        "rank1_ub": 20,
+        "proven_lower_bound": 28,
+        "time_sec": 0.0074
+      },
+      "<5,5,5>": {
+        "n": 5,
+        "p": 4,
+        "a_proj": 9,
+        "reduced_shape": [
+          630,
+          630
+        ],
+        "full_shape": [
+          3150,
+          3150
+        ],
+        "exact_rank": 3150,
+        "rank1_ub": 70,
+        "proven_lower_bound": 45,
+        "time_sec": 0.129
+      }
+    },
+    "rectangular": {
+      "<2,2,3>": {
+        "p": 1,
+        "a_proj": 3,
+        "shape": [
+          18,
+          18
+        ],
+        "exact_rank": 18,
+        "rank1_ub": 2,
+        "proven_lower_bound": 9,
+        "time_sec": 0.0008
+      },
+      "<2,3,3>": {
+        "p": 2,
+        "a_proj": 5,
+        "shape": [
+          60,
+          90
+        ],
+        "exact_rank": 60,
+        "rank1_ub": 6,
+        "proven_lower_bound": 10,
+        "time_sec": 0.002
+      },
+      "<3,3,4>": {
+        "p": 2,
+        "a_proj": 5,
+        "shape": [
+          120,
+          120
+        ],
+        "exact_rank": 120,
+        "rank1_ub": 6,
+        "proven_lower_bound": 20,
+        "time_sec": 0.004
+      },
+      "<3,4,4>": {
+        "p": 3,
+        "a_proj": 7,
+        "shape": [
+          420,
+          560
+        ],
+        "exact_rank": 420,
+        "rank1_ub": 20,
+        "proven_lower_bound": 21,
+        "time_sec": 0.0287
+      }
+    }
+  },
+  "module2_young_ceiling_barrier": {
+    "C^4 (<2,2,2>)": {
+      "max_ratio": 5.7391,
+      "max_integer_bound": 6,
+      "achieving_pi": [
+        8,
+        1
+      ],
+      "achieving_mu": [
+        8,
+        1,
+        1
+      ]
+    },
+    "a'=3 proj (<2,2,2>)": {
+      "max_ratio": 6.0,
+      "max_integer_bound": 6,
+      "achieving_pi": [
+        1
+      ],
+      "achieving_mu": [
+        1,
+        1
+      ]
+    },
+    "a'=5 proj (<3,3,3>)": {
+      "max_ratio": 15.0,
+      "max_integer_bound": 15,
+      "achieving_pi": [
+        1,
+        1
+      ],
+      "achieving_mu": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C^9 (<3,3,3>)": {
+      "max_ratio": 16.2,
+      "max_integer_bound": 17,
+      "achieving_pi": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "achieving_mu": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "module3_border_apolarity_proofs": {
+    "<2,2,2>": {
+      "tensor": "<2,2,2>",
+      "ker_dim": 12,
+      "hasse_edges_verified": 20,
+      "ruled_out_r": 6,
+      "proven_lower_bound": 7,
+      "borel_ideals_tested_at_r": 3,
+      "survivors_at_r": 0,
+      "sharpness_r": 7,
+      "sharpness_survivors": 4,
+      "sharpness_total": 4,
+      "sharpness_111_triples": 9,
+      "proof_certificate_rows": [
+        {
+          "omit": [
+            10,
+            11
+          ],
+          "dim_210": 36,
+          "lim_210": 34,
+          "dim_120": 34,
+          "lim_120": 34,
+          "pass": false
+        },
+        {
+          "omit": [
+            9,
+            11
+          ],
+          "dim_210": 35,
+          "lim_210": 34,
+          "dim_120": 35,
+          "lim_120": 34,
+          "pass": false
+        },
+        {
+          "omit": [
+            5,
+            11
+          ],
+          "dim_210": 34,
+          "lim_210": 34,
+          "dim_120": 36,
+          "lim_120": 34,
+          "pass": false
+        }
+      ],
+      "time_sec": 0.1648
+    },
+    "<2,2,3>": {
+      "tensor": "<2,2,3>",
+      "ker_dim": 18,
+      "hasse_edges_verified": 33,
+      "ruled_out_r": 9,
+      "proven_lower_bound": 10,
+      "borel_ideals_tested_at_r": 5,
+      "survivors_at_r": 0,
+      "sharpness_r": 10,
+      "sharpness_survivors": 7,
+      "sharpness_total": 8,
+      "sharpness_111_triples": null,
+      "proof_certificate_rows": [
+        {
+          "omit": [
+            14,
+            16,
+            17
+          ],
+          "dim_210": 53,
+          "lim_210": 51,
+          "dim_120": 74,
+          "lim_120": 75,
+          "pass": false
+        },
+        {
+          "omit": [
+            8,
+            16,
+            17
+          ],
+          "dim_210": 52,
+          "lim_210": 51,
+          "dim_120": 76,
+          "lim_120": 75,
+          "pass": false
+        },
+        {
+          "omit": [
+            15,
+            16,
+            17
+          ],
+          "dim_210": 54,
+          "lim_210": 51,
+          "dim_120": 72,
+          "lim_120": 75,
+          "pass": false
+        },
+        {
+          "omit": [
+            8,
+            14,
+            17
+          ],
+          "dim_210": 51,
+          "lim_210": 51,
+          "dim_120": 76,
+          "lim_120": 75,
+          "pass": false
+        },
+        {
+          "omit": [
+            11,
+            14,
+            17
+          ],
+          "dim_210": 52,
+          "lim_210": 51,
+          "dim_120": 74,
+          "lim_120": 75,
+          "pass": false
+        }
+      ],
+      "time_sec": 0.0542
+    },
+    "<2,3,3>": {
+      "tensor": "<2,3,3>",
+      "ker_dim": 27,
+      "hasse_edges_verified": 54,
+      "ruled_out_r": 13,
+      "proven_lower_bound": 14,
+      "borel_ideals_tested_at_r": 10,
+      "survivors_at_r": 0,
+      "sharpness_r": 14,
+      "sharpness_survivors": 15,
+      "sharpness_total": 15,
+      "sharpness_111_triples": null,
+      "proof_certificate_rows": [
+        {
+          "omit": [
+            17,
+            23,
+            25,
+            26
+          ],
+          "dim_210": 114,
+          "lim_210": 113,
+          "dim_120": 114,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            23,
+            24,
+            25,
+            26
+          ],
+          "dim_210": 116,
+          "lim_210": 113,
+          "dim_120": 110,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            22,
+            23,
+            25,
+            26
+          ],
+          "dim_210": 114,
+          "lim_210": 113,
+          "dim_120": 111,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            20,
+            23,
+            25,
+            26
+          ],
+          "dim_210": 114,
+          "lim_210": 113,
+          "dim_120": 112,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            17,
+            24,
+            25,
+            26
+          ],
+          "dim_210": 116,
+          "lim_210": 113,
+          "dim_120": 112,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            16,
+            17,
+            25,
+            26
+          ],
+          "dim_210": 114,
+          "lim_210": 113,
+          "dim_120": 114,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            8,
+            17,
+            25,
+            26
+          ],
+          "dim_210": 112,
+          "lim_210": 113,
+          "dim_120": 116,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            17,
+            20,
+            23,
+            26
+          ],
+          "dim_210": 112,
+          "lim_210": 113,
+          "dim_120": 114,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            14,
+            17,
+            23,
+            26
+          ],
+          "dim_210": 111,
+          "lim_210": 113,
+          "dim_120": 114,
+          "lim_120": 113,
+          "pass": false
+        },
+        {
+          "omit": [
+            8,
+            17,
+            23,
+            26
+          ],
+          "dim_210": 110,
+          "lim_210": 113,
+          "dim_120": 116,
+          "lim_120": 113,
+          "pass": false
+        }
+      ],
+      "time_sec": 0.2215
+    },
+    "<2,3,4>": {
+      "tensor": "<2,3,4>",
+      "ker_dim": 36,
+      "hasse_edges_verified": 75,
+      "ruled_out_r": 16,
+      "proven_lower_bound": 17,
+      "borel_ideals_tested_at_r": 11,
+      "survivors_at_r": 0,
+      "sharpness_r": 17,
+      "sharpness_survivors": 2,
+      "sharpness_total": 17,
+      "sharpness_111_triples": null,
+      "proof_certificate_rows": [
+        {
+          "omit": [
+            23,
+            31,
+            34,
+            35
+          ],
+          "dim_210": 156,
+          "lim_210": 152,
+          "dim_120": 203,
+          "lim_120": 200,
+          "pass": false
+        },
+        {
+          "omit": [
+            31,
+            33,
+            34,
+            35
+          ],
+          "dim_210": 158,
+          "lim_210": 152,
+          "dim_120": 199,
+          "lim_120": 200,
+          "pass": false
+        },
+        {
+          "omit": [
+            30,
+            31,
+            34,
+            35
+          ],
+          "dim_210": 156,
+          "lim_210": 152,
+          "dim_120": 199,
+          "lim_120": 200,
+          "pass": false
+        },
+        {
+          "omit": [
+            27,
+            31,
+            34,
+            35
+          ],
+          "dim_210": 156,
+          "lim_210": 152,
+          "dim_120": 200,
+          "lim_120": 200,
+          "pass": false
+        },
+        {
+          "omit": [
+            23,
+            33,
+            34,
+            35
+          ],
+          "dim_210": 158,
+          "lim_210": 152,
+          "dim_120": 202,
+          "lim_120": 200,
+          "pass": false
+        }
+      ],
+      "time_sec": 0.4513
+    },
+    "<2,4,4>": {
+      "tensor": "<2,4,4>",
+      "ker_dim": 48,
+      "hasse_edges_verified": 104,
+      "ruled_out_r": 21,
+      "proven_lower_bound": 22,
+      "borel_ideals_tested_at_r": 19,
+      "survivors_at_r": 0,
+      "sharpness_r": 22,
+      "sharpness_survivors": 8,
+      "sharpness_total": 34,
+      "sharpness_111_triples": null,
+      "proof_certificate_rows": [
+        {
+          "omit": [
+            35,
+            43,
+            45,
+            46,
+            47
+          ],
+          "dim_210": 273,
+          "lim_210": 267,
+          "dim_120": 269,
+          "lim_120": 267,
+          "pass": false
+        },
+        {
+          "omit": [
+            35,
+            42,
+            43,
+            46,
+            47
+          ],
+          "dim_210": 270,
+          "lim_210": 267,
+          "dim_120": 269,
+          "lim_120": 267,
+          "pass": false
+        },
+        {
+          "omit": [
+            35,
+            39,
+            43,
+            46,
+            47
+          ],
+          "dim_210": 270,
+          "lim_210": 267,
+          "dim_120": 270,
+          "lim_120": 267,
+          "pass": false
+        },
+        {
+          "omit": [
+            34,
+            35,
+            43,
+            46,
+            47
+          ],
+          "dim_210": 271,
+          "lim_210": 267,
+          "dim_120": 271,
+          "lim_120": 267,
+          "pass": false
+        },
+        {
+          "omit": [
+            31,
+            35,
+            43,
+            46,
+            47
+          ],
+          "dim_210": 269,
+          "lim_210": 267,
+          "dim_120": 270,
+          "lim_120": 267,
+          "pass": false
+        }
+      ],
+      "time_sec": 1.5515
+    }
+  },
+  "module4_strassen_exact_certificate": {
+    "strassen_rank": 7,
+    "exact_integer_match": true,
+    "combined_theorem": "border_rank(<2,2,2>) == rank(<2,2,2>) == 7"
+  },
+  "total_elapsed_sec": 2.657
+}

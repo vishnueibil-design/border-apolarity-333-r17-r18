@@ -1,0 +1,49 @@
+{
+  "author": "Vishnu Kumar Panchal",
+  "email": "vishnu.eibil@gmail.com",
+  "exact_qq_111_ranks": {
+    "(156,156,156)": 710,
+    "(20,55,85)": 710,
+    "(197,66,108)_[1:1]": 712,
+    "(197,66,108)_[1:17]": 714
+  },
+  "exact_qq_rigidity": {
+    "D223_Q0_u2": {
+      "rk_Q": [
+        384,
+        386
+      ],
+      "sat_Q": [
+        6,
+        5
+      ],
+      "dim_T_Q": 16,
+      "dim_Lie_Q": 16,
+      "non_lie_Q": 0
+    },
+    "P1_197_1_1_L1": {
+      "rk_Q": [
+        387,
+        387
+      ],
+      "sat_Q": [
+        6,
+        6
+      ],
+      "dim_T_Q": 8,
+      "dim_Lie_Q": 8,
+      "non_lie_Q": 0
+    }
+  },
+  "rational_reconstructions": {
+    "D20_QC_lambda_142813": "-312/7",
+    "P1_193_L0_Q_875000_675785": [
+      "-21/8",
+      "441/256"
+    ],
+    "P1_193_L0_Q_factored": "(1 - (21/16)*t)^2",
+    "P1_207_134_lambda_214287": "9/14",
+    "P1_207_t1_C2_29411": "-29/34"
+  },
+  "total_elapsed_sec": 5.919
+}

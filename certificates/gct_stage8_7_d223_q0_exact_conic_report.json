@@ -1,0 +1,138 @@
+{
+  "author": "Vishnu Kumar Panchal",
+  "email": "vishnu.eibil@gmail.com",
+  "verified_claims": [
+    "C_2(D#223) verified: K=9, 6 eqs (c1^2+c1*c7+c5*c6=0 and c8*{c1,c5,c6,c7,c8}=0).",
+    "Sampled smooth point [1,1,2,3,5,2,-1,1,0] on Q_0 lifts to an exact 32-coordinate Z[t,y3] genus-0 conic y3^2+(t+2t^2)y3-2t^2+4t^4=0.",
+    "EXACT QQ (zero GF(p)) proof at u=2 (t=-1/2) and u=1 (t=-2/13): rk_Q=(384,386), sat_Q=(6,5), dimT_Q=16 == dimLie_Q=16 (0 non-Lie).",
+    "Corners (c1=c5=0; c1=-c7,c5=0) and singular vertex endpoint (3 points) land on rigid 16D orbits (sat=(6,5), 0 non-Lie)."
+  ],
+  "honest_scope_note": "Exact QQ verification is at u=1,2 on the sampled smooth point [1,1,2,3,5,2,-1,1,0]; universal component-wide symbolic proof across all of Q_0 (and corners c1=c6=0, c1=-c7 & c6=0) remains part of the full formal proof roadmap.",
+  "cone_eqs": [
+    "c1**2 + c1*c7 + c5*c6",
+    "c1*c8",
+    "c5*c8",
+    "c6*c8",
+    "c7*c8",
+    "c8**2"
+  ],
+  "conic_eq": "4*t**4 - 2*t**2 + y3**2 + y3*(2*t**2 + t)",
+  "exact_qq_evaluations": [
+    {
+      "rk_Q": [
+        384,
+        386
+      ],
+      "sat_Q": [
+        6,
+        5
+      ],
+      "dim_T_Q": 16,
+      "dim_Lie_Q": 16,
+      "non_lie_Q": 0,
+      "u": 2,
+      "t": "-1/2",
+      "y3": "-1/2",
+      "time_sec": 0.851
+    },
+    {
+      "rk_Q": [
+        384,
+        386
+      ],
+      "sat_Q": [
+        6,
+        5
+      ],
+      "dim_T_Q": 16,
+      "dim_Lie_Q": 16,
+      "non_lie_Q": 0,
+      "u": 1,
+      "t": "-2/13",
+      "y3": "-28/169",
+      "time_sec": 17.621
+    }
+  ],
+  "corner_and_vertex_checks": [
+    {
+      "label": "c1=c5=0",
+      "arc_deg": 3,
+      "rk": [
+        384,
+        386
+      ],
+      "sat": [
+        6,
+        5
+      ],
+      "dim_T": 16,
+      "dim_Lie": 16,
+      "non_lie": 0
+    },
+    {
+      "label": "c1=-c7,c5=0",
+      "arc_deg": 4,
+      "rk": [
+        384,
+        386
+      ],
+      "sat": [
+        6,
+        5
+      ],
+      "dim_T": 16,
+      "dim_Lie": 16,
+      "non_lie": 0
+    },
+    {
+      "label": "vertex (0,0,1,0,0)",
+      "arc_deg": 1,
+      "rk": [
+        384,
+        386
+      ],
+      "sat": [
+        6,
+        5
+      ],
+      "dim_T": 16,
+      "dim_Lie": 16,
+      "non_lie": 0
+    },
+    {
+      "label": "vertex (-3,0,1,0,0)",
+      "arc_deg": 2,
+      "rk": [
+        384,
+        386
+      ],
+      "sat": [
+        6,
+        5
+      ],
+      "dim_T": 16,
+      "dim_Lie": 16,
+      "non_lie": 0
+    },
+    {
+      "label": "vertex smooth pt",
+      "arc_deg": 2,
+      "rk": [
+        384,
+        386
+      ],
+      "sat": [
+        6,
+        5
+      ],
+      "dim_T": 16,
+      "dim_Lie": 16,
+      "non_lie": 0
+    }
+  ],
+  "mirror_D225_base_rk": [
+    386,
+    384
+  ],
+  "total_elapsed_sec": 72.992
+}
