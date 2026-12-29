@@ -4,7 +4,7 @@
 **Location:** Kota, Rajasthan, India  
 **Version:** `v1.4.0` (Stages 1 – 9 Audit & Exact-$\mathbb{Q}$ Upgrade)  
 **Year:** 2026  
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755040.svg)](https://doi.org/10.5281/zenodo.25755040)
 > **A 22-Stage Standalone Computational Proof & Audit Suite for Geometric Complexity Theory (GCT), `<3,3,3>` Border Rank, Border Apolarity, Higher-Order Massey Cones, Vector Padé Rational Curves, Genus-0 Algebraic Conics, `P^1` Jump-Pole Audits, and Exact Characteristic-0 `QQ` Verification.**
 
 ---
