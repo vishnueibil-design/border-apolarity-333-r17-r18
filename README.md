@@ -52,7 +52,15 @@
 4. **Universal characteristic-0 completion:** Lift all remaining `GF(p)` rational curves (`D#20 Q_C`, `P1#193 L_0`, `D#157 L_1`, `P1#207 L_0`, `P1#206 MIS1a`, `P1#207 B1`) to exact $\mathbb{Q}(t)$ identities (holding for all $t \in \mathbb{C}$, not only sampled `t`), verify `rad(I) == intersection P_i` symbolically on all `C_2` cones without hardcoded equations, and verify `slack > 0` ideals cannot saturate via independent `I_210 / I_120` deformations.
 
 ---
-
+@software{panchal2026gct333atlas,
+  author    = {Vishnu Kumar Panchal},
+  Email     = {vishnu.eibil@gmail.com},
+  title     = {Exact GCT and Border Apolarity Atlas for 3x3 Matrix Multiplication (<3,3,3> at r = 17)},
+  version   = {1.4.0},
+  year      = {2026},
+  doi       = {10.5281/zenodo.25755040},
+  url       = {https://doi.org/10.5281/zenodo.25755040}
+}
 ## Reproduction
 
 Requirements: Python 3.10+, `numpy`, `scipy`, `sympy`.
