@@ -9,8 +9,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5884,
-      "sha256": "66b524dfb139c46e6a52d4b3cf5c1ae21bb37ae0e656c93a8638017a7f11a511"
+      "bytes": 8281,
+      "sha256": "ac43b7d1d4ae040eeb87dc9f099a150dc9b7ce3aeb90ce0237c08ff99c2724c3"
     },
     {
       "path": "LICENSE",
@@ -18,9 +18,8 @@
       "sha256": "7fab44293a04f3938829d85b8a4543f41104cafe74bd7fda4d7bb9d9f58e749c"
     },
     {
-      "path": "CITATION.cff",
-      "bytes": 550,
-      "sha256": "3f9283973f109989bf8f64119eaa7cf43139b34eba8928df2427ac9812a525a8"
+      "bytes": 628,
+      "sha256": "7fb2bc48b4230af9cb2402f5d1abd36c12aea0f044320afadfe6b1d797f0b60a"
     },
     {
       "path": "run_all_gct_stages.py",
